@@ -558,6 +558,21 @@
      "pts": 21
     },
     {
+     "dg": 4,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
+     "g": 6,
+     "gc": 20,
+     "gf": 24,
+     "id": "1759",
+     "nombre": "E.D.M. San Blas A",
+     "nuestro": false,
+     "p": 3,
+     "pj": 12,
+     "pos": 8,
+     "pts": 21
+    },
+    {
      "dg": 5,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010921189_3528_TAJAMAR.jpg",
@@ -569,23 +584,8 @@
      "nuestro": false,
      "p": 4,
      "pj": 12,
-     "pos": 8,
-     "pts": 20
-    },
-    {
-     "dg": 6,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266052_MR.png",
-     "g": 6,
-     "gc": 17,
-     "gf": 23,
-     "id": "19245961",
-     "nombre": "Madrid Rio-Arganzuela C",
-     "nuestro": false,
-     "p": 6,
-     "pj": 13,
      "pos": 9,
-     "pts": 19
+     "pts": 20
     },
     {
      "dg": 6,
@@ -603,34 +603,19 @@
      "pts": 19
     },
     {
-     "dg": 1,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
-     "g": 5,
-     "gc": 20,
-     "gf": 21,
-     "id": "1759",
-     "nombre": "E.D.M. San Blas A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 11,
-     "pos": 11,
-     "pts": 18
-    },
-    {
-     "dg": 1,
+     "dg": 6,
      "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
-     "g": 5,
-     "gc": 21,
-     "gf": 22,
-     "id": "6817156",
-     "nombre": "Union Valdebernardo B",
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266052_MR.png",
+     "g": 6,
+     "gc": 17,
+     "gf": 23,
+     "id": "19245961",
+     "nombre": "Madrid Rio-Arganzuela C",
      "nuestro": false,
      "p": 6,
-     "pj": 12,
-     "pos": 12,
-     "pts": 16
+     "pj": 13,
+     "pos": 11,
+     "pts": 19
     },
     {
      "dg": -6,
@@ -644,6 +629,21 @@
      "nuestro": false,
      "p": 7,
      "pj": 13,
+     "pos": 12,
+     "pts": 16
+    },
+    {
+     "dg": 1,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
+     "g": 5,
+     "gc": 21,
+     "gf": 22,
+     "id": "6817156",
+     "nombre": "Union Valdebernardo B",
+     "nuestro": false,
+     "p": 6,
+     "pj": 12,
      "pos": 13,
      "pts": 16
     },
@@ -678,6 +678,21 @@
      "pts": 14
     },
     {
+     "dg": -19,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014191144_escudo.jfif",
+     "g": 4,
+     "gc": 40,
+     "gf": 21,
+     "id": "10816181",
+     "nombre": "Club de Atletismo los Olmos",
+     "nuestro": false,
+     "p": 9,
+     "pj": 13,
+     "pos": 16,
+     "pts": 12
+    },
+    {
      "dg": -27,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011195225_WhatsApp_Image_2022_07_21_at_07.43.24.jpeg",
@@ -689,23 +704,8 @@
      "nuestro": false,
      "p": 10,
      "pj": 14,
-     "pos": 16,
-     "pts": 10
-    },
-    {
-     "dg": -22,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014191144_escudo.jfif",
-     "g": 3,
-     "gc": 40,
-     "gf": 18,
-     "id": "10816181",
-     "nombre": "Club de Atletismo los Olmos",
-     "nuestro": false,
-     "p": 9,
-     "pj": 12,
      "pos": 17,
-     "pts": 9
+     "pts": 10
     }
    ],
    "jornada": 34,
@@ -789,19 +789,19 @@
      "pts": 20
     },
     {
-     "dg": 22,
+     "dg": 28,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000047865_3583%20EMF%20ALUCHE.jpg",
-     "g": 5,
-     "gc": 20,
-     "gf": 42,
+     "g": 6,
+     "gc": 21,
+     "gf": 49,
      "id": "2269821",
      "nombre": "Aluche C",
      "nuestro": false,
      "p": 4,
-     "pj": 11,
+     "pj": 12,
      "pos": 6,
-     "pts": 17
+     "pts": 20
     },
     {
      "dg": 17,
@@ -819,17 +819,17 @@
      "pts": 17
     },
     {
-     "dg": 14,
+     "dg": 13,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
      "g": 5,
-     "gc": 19,
-     "gf": 33,
+     "gc": 22,
+     "gf": 35,
      "id": "948",
      "nombre": "Orcasitas A",
      "nuestro": false,
-     "p": 4,
-     "pj": 11,
+     "p": 5,
+     "pj": 12,
      "pos": 8,
      "pts": 17
     },
@@ -879,6 +879,21 @@
      "pts": 14
     },
     {
+     "dg": -5,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
+     "g": 4,
+     "gc": 38,
+     "gf": 33,
+     "id": "3359622",
+     "nombre": "Fundacion Rayo Vallecano F",
+     "nuestro": false,
+     "p": 6,
+     "pj": 12,
+     "pos": 12,
+     "pts": 14
+    },
+    {
      "dg": -21,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345714_juventud.png",
@@ -890,37 +905,37 @@
      "nuestro": false,
      "p": 7,
      "pj": 12,
-     "pos": 12,
+     "pos": 13,
      "pts": 13
     },
     {
-     "dg": -15,
+     "dg": -21,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011006784_Logo.png",
      "g": 4,
-     "gc": 41,
-     "gf": 26,
+     "gc": 48,
+     "gf": 27,
      "id": "10656336",
      "nombre": "Nuevo Versalles-Loranca C",
      "nuestro": false,
-     "p": 7,
-     "pj": 11,
-     "pos": 13,
+     "p": 8,
+     "pj": 12,
+     "pos": 14,
      "pts": 12
     },
     {
-     "dg": -6,
+     "dg": -10,
      "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
      "g": 3,
-     "gc": 36,
-     "gf": 30,
-     "id": "3359622",
-     "nombre": "Fundacion Rayo Vallecano F",
+     "gc": 39,
+     "gf": 29,
+     "id": "1272",
+     "nombre": "San Cristobal de los Angeles A",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
-     "pos": 14,
+     "p": 7,
+     "pj": 12,
+     "pos": 15,
      "pts": 11
     },
     {
@@ -935,21 +950,6 @@
      "nuestro": false,
      "p": 6,
      "pj": 11,
-     "pos": 15,
-     "pts": 11
-    },
-    {
-     "dg": -10,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
-     "g": 3,
-     "gc": 39,
-     "gf": 29,
-     "id": "1272",
-     "nombre": "San Cristobal de los Angeles A",
-     "nuestro": false,
-     "p": 7,
-     "pj": 12,
      "pos": 16,
      "pts": 11
     },
@@ -1035,17 +1035,17 @@
      "pts": 20
     },
     {
-     "dg": 8,
+     "dg": 7,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010849385_arganda66px.jpg",
      "g": 5,
-     "gc": 13,
-     "gf": 21,
+     "gc": 16,
+     "gf": 23,
      "id": "4920195",
      "nombre": "Arganda A",
      "nuestro": false,
-     "p": 2,
-     "pj": 9,
+     "p": 3,
+     "pj": 10,
      "pos": 4,
      "pts": 17
     },
@@ -1110,6 +1110,21 @@
      "pts": 15
     },
     {
+     "dg": -2,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 4,
+     "gc": 25,
+     "gf": 23,
+     "id": "8961562",
+     "nombre": "Ciudad de los Ángeles A",
+     "nuestro": true,
+     "p": 3,
+     "pj": 10,
+     "pos": 9,
+     "pts": 15
+    },
+    {
      "dg": -6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
@@ -1121,7 +1136,7 @@
      "nuestro": false,
      "p": 5,
      "pj": 10,
-     "pos": 9,
+     "pos": 10,
      "pts": 13
     },
     {
@@ -1136,21 +1151,6 @@
      "nuestro": false,
      "p": 4,
      "pj": 10,
-     "pos": 10,
-     "pts": 12
-    },
-    {
-     "dg": -3,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 3,
-     "gc": 23,
-     "gf": 20,
-     "id": "8961562",
-     "nombre": "Ciudad de los Ángeles A",
-     "nuestro": true,
-     "p": 3,
-     "pj": 9,
      "pos": 11,
      "pts": 12
     },
@@ -1236,6 +1236,21 @@
   "https://www.elbalondemadrid.es/competicion/26737768/grupo/26737795/jornadas": {
    "filas": [
     {
+     "dg": 40,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266052_MR.png",
+     "g": 7,
+     "gc": 9,
+     "gf": 49,
+     "id": "10655688",
+     "nombre": "Madrid Rio-Arganzuela C",
+     "nuestro": false,
+     "p": 0,
+     "pj": 8,
+     "pos": 1,
+     "pts": 22
+    },
+    {
      "dg": 26,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
@@ -1247,21 +1262,6 @@
      "nuestro": false,
      "p": 1,
      "pj": 8,
-     "pos": 1,
-     "pts": 19
-    },
-    {
-     "dg": 22,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266052_MR.png",
-     "g": 6,
-     "gc": 9,
-     "gf": 31,
-     "id": "10655688",
-     "nombre": "Madrid Rio-Arganzuela C",
-     "nuestro": false,
-     "p": 0,
-     "pj": 7,
      "pos": 2,
      "pts": 19
     },
@@ -1371,17 +1371,17 @@
      "pts": 10
     },
     {
-     "dg": -11,
+     "dg": -29,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
      "g": 2,
-     "gc": 19,
+     "gc": 37,
      "gf": 8,
      "id": "15292008",
      "nombre": "Racing de Villaverde D",
      "nuestro": false,
-     "p": 4,
-     "pj": 7,
+     "p": 5,
+     "pj": 8,
      "pos": 10,
      "pts": 7
     },
@@ -1557,21 +1557,6 @@
      "pts": 18
     },
     {
-     "dg": 6,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
-     "g": 4,
-     "gc": 17,
-     "gf": 23,
-     "id": "2730",
-     "nombre": "Union Deportiva la Poveda A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 9,
-     "pos": 8,
-     "pts": 14
-    },
-    {
      "dg": 5,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
@@ -1580,6 +1565,21 @@
      "gf": 23,
      "id": "1549",
      "nombre": "Escuela de Futbol Arganda A",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 8,
+     "pts": 14
+    },
+    {
+     "dg": 5,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010913564_logo_poveda.jpg",
+     "g": 4,
+     "gc": 18,
+     "gf": 23,
+     "id": "2730",
+     "nombre": "Union Deportiva la Poveda A",
      "nuestro": false,
      "p": 4,
      "pj": 10,
@@ -1602,6 +1602,21 @@
      "pts": 13
     },
     {
+     "dg": -5,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
+     "g": 4,
+     "gc": 22,
+     "gf": 17,
+     "id": "1031681",
+     "nombre": "Santiago Apóstol Villaverde A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 10,
+     "pos": 11,
+     "pts": 13
+    },
+    {
      "dg": 2,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
@@ -1613,23 +1628,8 @@
      "nuestro": false,
      "p": 6,
      "pj": 10,
-     "pos": 11,
-     "pts": 12
-    },
-    {
-     "dg": -6,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-     "g": 3,
-     "gc": 22,
-     "gf": 16,
-     "id": "1031681",
-     "nombre": "Santiago Apóstol Villaverde A",
-     "nuestro": false,
-     "p": 5,
-     "pj": 9,
      "pos": 12,
-     "pts": 10
+     "pts": 12
     },
     {
      "dg": -19,
@@ -2301,6 +2301,21 @@
      "pts": 19
     },
     {
+     "dg": 12,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 5,
+     "gc": 19,
+     "gf": 31,
+     "id": "6818931",
+     "nombre": "Ciudad de los Ángeles B",
+     "nuestro": true,
+     "p": 1,
+     "pj": 9,
+     "pos": 4,
+     "pts": 18
+    },
+    {
      "dg": 10,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039101_4308-rosales.jpg",
@@ -2312,23 +2327,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 9,
-     "pos": 4,
-     "pts": 17
-    },
-    {
-     "dg": 6,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 4,
-     "gc": 19,
-     "gf": 25,
-     "id": "6818931",
-     "nombre": "Ciudad de los Ángeles B",
-     "nuestro": true,
-     "p": 1,
-     "pj": 8,
      "pos": 5,
-     "pts": 15
+     "pts": 17
     },
     {
      "dg": 12,
@@ -2466,17 +2466,17 @@
      "pts": 7
     },
     {
-     "dg": -17,
+     "dg": -23,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000096878_EQUIPO_LEGASUR.jpg",
      "g": 2,
-     "gc": 35,
+     "gc": 41,
      "gf": 18,
      "id": "21430705",
      "nombre": "Legasur-Rayo B",
      "nuestro": false,
-     "p": 6,
-     "pj": 9,
+     "p": 7,
+     "pj": 10,
      "pos": 15,
      "pts": 7
     },
@@ -5670,6 +5670,32 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258054_adepo.png",
    "fecha": "2026-11-28",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARIO CHICHES ROMERO",
+     "lado": "local",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ADEPO PALOMERAS 'A'",
+     "jugador": "ANAS EL AHMADI EL KHARRAZ",
+     "lado": "visitante",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ADEPO PALOMERAS 'A'",
+     "jugador": "ADRIAN VENTOSA JIMENEZ",
+     "lado": "visitante",
+     "minuto": 43,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Alevín F-7 Grupo 6",
    "hora": "13:30",
    "jornada": 8,
@@ -5685,6 +5711,7 @@
     1,
     2
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738132/grupo/26738138/jornadas",
    "visitante": [
     "15290321",
@@ -6602,6 +6629,72 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
    "fecha": "2026-11-28",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARIO CARRETERO DE CIEN",
+     "lado": "local",
+     "minuto": 43,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+     "lado": "visitante",
+     "minuto": 20,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ERIK CORDON GARCIA",
+     "lado": "visitante",
+     "minuto": 34,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "IZAN MARTINEZ BALDONADO",
+     "lado": "visitante",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+     "lado": "visitante",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "GABRIEL MARTIN LANDA",
+     "lado": "visitante",
+     "minuto": 56,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "IZAN MARTINEZ BALDONADO",
+     "lado": "visitante",
+     "minuto": 65,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ARES HERNANDEZ PEREZ",
+     "lado": "visitante",
+     "minuto": 68,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Infantil Grupo 5",
    "hora": "10:30",
    "jornada": 10,
@@ -6616,6 +6709,36 @@
    "resultado": [
     1,
     7
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ABEL BARTOLOMÉ CEJAS",
+     "lado": "local",
+     "minuto": 19,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "ADRIAN ORTIZ PEÑA",
+     "lado": "local",
+     "minuto": 55,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ARES HERNANDEZ PEREZ",
+     "lado": "visitante",
+     "minuto": 30,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "ESCUELA DE FUTBOL ARGANDA 'A'",
+     "jugador": "ADRIÁN SÁNCHEZ GONZÁLEZ",
+     "lado": "visitante",
+     "minuto": 61,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
@@ -8941,7 +9064,10 @@
     5,
     14
    ],
-   "resultado": null,
+   "resultado": [
+    6,
+    0
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738300/grupo/26738319/jornadas",
    "visitante": [
     "21430705",
@@ -9837,6 +9963,80 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
    "fecha": "2026-11-28",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "IVAN FERNANDEZ OVEJERO",
+     "lado": "local",
+     "minuto": 5,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "DAVID SILVA SANTOFIMIA",
+     "lado": "local",
+     "minuto": 65,
+     "penalti": true,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "DANIEL OVIEDO REIFARTH",
+     "lado": "visitante",
+     "minuto": 10,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "LUIS LOPEZ RODRIGUEZ",
+     "lado": "visitante",
+     "minuto": 12,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "LUIS LOPEZ RODRIGUEZ",
+     "lado": "visitante",
+     "minuto": 34,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "SANTHIAGO ABRAHAM MENDOZA PULIDO",
+     "lado": "visitante",
+     "minuto": 43,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "ADRIAN MARTIN DE VEGA",
+     "lado": "visitante",
+     "minuto": 50,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "RAFAEL HORNERO JIMENEZ",
+     "lado": "visitante",
+     "minuto": 54,
+     "penalti": true,
+     "propia": false
+    },
+    {
+     "equipo": "A.D.C. SAN FERMIN 'B'",
+     "jugador": "CARLOS QUIROS JIMENEZ",
+     "lado": "visitante",
+     "minuto": 69,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Segunda Juvenil Grupo 13",
    "hora": "14:30",
    "jornada": 10,
@@ -9851,6 +10051,29 @@
    "resultado": [
     2,
     7
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "IVAN FERNANDEZ OVEJERO",
+     "lado": "local",
+     "minuto": 66,
+     "tipo": "roja"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "JEREMY ALEXANDER RESTREPO HERRERA",
+     "lado": "local",
+     "minuto": 71,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "JEREMY ALEXANDER RESTREPO HERRERA",
+     "lado": "local",
+     "minuto": 83,
+     "tipo": "roja"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738323/grupo/27131269/jornadas",
    "visitante": [
