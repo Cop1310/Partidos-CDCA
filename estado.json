@@ -2301,21 +2301,6 @@
      "pts": 22
     },
     {
-     "dg": 12,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 5,
-     "gc": 19,
-     "gf": 31,
-     "id": "6818931",
-     "nombre": "Ciudad de los Ángeles B",
-     "nuestro": true,
-     "p": 1,
-     "pj": 9,
-     "pos": 4,
-     "pts": 18
-    },
-    {
      "dg": 13,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000086011_1966_EF_AV_LA_CHIMENEA.JPG",
@@ -2327,8 +2312,23 @@
      "nuestro": false,
      "p": 3,
      "pj": 10,
-     "pos": 5,
+     "pos": 4,
      "pts": 19
+    },
+    {
+     "dg": 11,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 5,
+     "gc": 21,
+     "gf": 32,
+     "id": "6818931",
+     "nombre": "Ciudad de los Ángeles B",
+     "nuestro": true,
+     "p": 2,
+     "pj": 10,
+     "pos": 5,
+     "pts": 18
     },
     {
      "dg": 7,
@@ -2346,6 +2346,21 @@
      "pts": 17
     },
     {
+     "dg": 11,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
+     "g": 5,
+     "gc": 10,
+     "gf": 21,
+     "id": "13626589",
+     "nombre": "Villaverde Bajo B",
+     "nuestro": false,
+     "p": 4,
+     "pj": 10,
+     "pos": 7,
+     "pts": 16
+    },
+    {
      "dg": 6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
@@ -2357,23 +2372,8 @@
      "nuestro": false,
      "p": 4,
      "pj": 10,
-     "pos": 7,
-     "pts": 16
-    },
-    {
-     "dg": 10,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
-     "g": 4,
-     "gc": 9,
-     "gf": 19,
-     "id": "13626589",
-     "nombre": "Villaverde Bajo B",
-     "nuestro": false,
-     "p": 4,
-     "pj": 9,
      "pos": 8,
-     "pts": 13
+     "pts": 16
     },
     {
      "dg": 8,
@@ -3017,8 +3017,8 @@
    },
    "https://www.elbalondemadrid.es/competicion/26738323/grupo/27131269/jornadas": {
     "actual": 11,
-    "cursor": 30,
-    "fecha": "2026-12-02",
+    "cursor": null,
+    "fecha": "2026-12-03",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26738324/grupo/26738357/jornadas": {
@@ -9287,7 +9287,7 @@
    ],
    "pos": [
     16,
-    4
+    5
    ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738300/grupo/26738319/jornadas",
@@ -10665,7 +10665,7 @@
   },
   "5642863": {
    "acta": "https://www.elbalondemadrid.es/acta/5642863?temporada=22&competicion=26738323&grupo=27131269",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014267240_VILLAVERDE_SAN_ANDRES.png",
    "fecha": "2027-05-23",
