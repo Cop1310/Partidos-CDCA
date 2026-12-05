@@ -543,6 +543,21 @@
      "pts": 25
     },
     {
+     "dg": 4,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
+     "g": 6,
+     "gc": 21,
+     "gf": 25,
+     "id": "1759",
+     "nombre": "E.D.M. San Blas A",
+     "nuestro": false,
+     "p": 3,
+     "pj": 13,
+     "pos": 7,
+     "pts": 22
+    },
+    {
      "dg": 8,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011206462_fundacion_esc.jpg",
@@ -554,21 +569,6 @@
      "nuestro": false,
      "p": 6,
      "pj": 13,
-     "pos": 7,
-     "pts": 21
-    },
-    {
-     "dg": 4,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
-     "g": 6,
-     "gc": 20,
-     "gf": 24,
-     "id": "1759",
-     "nombre": "E.D.M. San Blas A",
-     "nuestro": false,
-     "p": 3,
-     "pj": 12,
      "pos": 8,
      "pts": 21
     },
@@ -633,6 +633,21 @@
      "pts": 17
     },
     {
+     "dg": -1,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
+     "g": 5,
+     "gc": 24,
+     "gf": 23,
+     "id": "6817156",
+     "nombre": "Union Valdebernardo B",
+     "nuestro": false,
+     "p": 7,
+     "pj": 14,
+     "pos": 13,
+     "pts": 17
+    },
+    {
      "dg": -6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
@@ -641,21 +656,6 @@
      "gf": 25,
      "id": "680068",
      "nombre": "Sport Villa de Vallecas",
-     "nuestro": false,
-     "p": 7,
-     "pj": 13,
-     "pos": 13,
-     "pts": 16
-    },
-    {
-     "dg": -1,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
-     "g": 5,
-     "gc": 23,
-     "gf": 22,
-     "id": "6817156",
-     "nombre": "Union Valdebernardo B",
      "nuestro": false,
      "p": 7,
      "pj": 13,

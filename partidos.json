@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-05 16:00",
+  "generado": "2026-12-05 18:44",
   "desde": "2026-12-05",
   "hasta": "2026-12-06",
   "texto": "",
@@ -8696,6 +8696,21 @@
         },
         {
           "pos": 7,
+          "id": "1759",
+          "nombre": "E.D.M. San Blas A",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
+          "pj": 13,
+          "g": 6,
+          "e": 4,
+          "p": 3,
+          "gf": 25,
+          "gc": 21,
+          "dg": 4,
+          "pts": 22
+        },
+        {
+          "pos": 8,
           "id": "6818907",
           "nombre": "Fundacion Rayo Vallecano C",
           "nuestro": false,
@@ -8707,21 +8722,6 @@
           "gf": 33,
           "gc": 25,
           "dg": 8,
-          "pts": 21
-        },
-        {
-          "pos": 8,
-          "id": "1759",
-          "nombre": "E.D.M. San Blas A",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
-          "pj": 12,
-          "g": 6,
-          "e": 3,
-          "p": 3,
-          "gf": 24,
-          "gc": 20,
-          "dg": 4,
           "pts": 21
         },
         {
@@ -8786,6 +8786,21 @@
         },
         {
           "pos": 13,
+          "id": "6817156",
+          "nombre": "Union Valdebernardo B",
+          "nuestro": false,
+          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
+          "pj": 14,
+          "g": 5,
+          "e": 2,
+          "p": 7,
+          "gf": 23,
+          "gc": 24,
+          "dg": -1,
+          "pts": 17
+        },
+        {
+          "pos": 14,
           "id": "680068",
           "nombre": "Sport Villa de Vallecas",
           "nuestro": false,
@@ -8797,21 +8812,6 @@
           "gf": 25,
           "gc": 31,
           "dg": -6,
-          "pts": 16
-        },
-        {
-          "pos": 14,
-          "id": "6817156",
-          "nombre": "Union Valdebernardo B",
-          "nuestro": false,
-          "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
-          "pj": 13,
-          "g": 5,
-          "e": 1,
-          "p": 7,
-          "gf": 22,
-          "gc": 23,
-          "dg": -1,
           "pts": 16
         },
         {
