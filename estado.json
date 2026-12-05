@@ -2517,21 +2517,6 @@
      "pts": 25
     },
     {
-     "dg": 28,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
-     "g": 8,
-     "gc": 12,
-     "gf": 40,
-     "id": "25049794",
-     "nombre": "Inter Promesas D",
-     "nuestro": false,
-     "p": 1,
-     "pj": 9,
-     "pos": 2,
-     "pts": 24
-    },
-    {
      "dg": 22,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011589039_MOSCARDO.png",
@@ -2540,6 +2525,21 @@
      "gf": 36,
      "id": "1031556",
      "nombre": "Colonia Moscardo D",
+     "nuestro": false,
+     "p": 1,
+     "pj": 9,
+     "pos": 2,
+     "pts": 24
+    },
+    {
+     "dg": 28,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
+     "g": 8,
+     "gc": 12,
+     "gf": 40,
+     "id": "25049794",
+     "nombre": "Inter Promesas D",
      "nuestro": false,
      "p": 1,
      "pj": 9,
@@ -11644,7 +11644,7 @@
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014267240_VILLAVERDE_SAN_ANDRES.png",
    "fecha": "2026-12-12",
    "grupo": "Segunda Cadete Grupo 27",
-   "hora": null,
+   "hora": "09:00",
    "jornada": 9,
    "local": [
     "13538232",
