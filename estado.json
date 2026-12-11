@@ -2502,19 +2502,19 @@
   "https://www.elbalondemadrid.es/competicion/26738323/grupo/27131269/jornadas": {
    "filas": [
     {
-     "dg": 24,
+     "dg": 29,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
-     "g": 8,
-     "gc": 10,
-     "gf": 34,
+     "g": 9,
+     "gc": 12,
+     "gf": 41,
      "id": "15277458",
      "nombre": "San Fermin B",
      "nuestro": false,
      "p": 0,
-     "pj": 9,
+     "pj": 10,
      "pos": 1,
-     "pts": 25
+     "pts": 28
     },
     {
      "dg": 22,
@@ -2682,17 +2682,17 @@
      "pts": 7
     },
     {
-     "dg": -9,
+     "dg": -14,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
      "g": 2,
-     "gc": 21,
-     "gf": 12,
+     "gc": 28,
+     "gf": 14,
      "id": "15292622",
      "nombre": "Ciudad de los Ángeles C",
      "nuestro": true,
-     "p": 6,
-     "pj": 8,
+     "p": 7,
+     "pj": 9,
      "pos": 13,
      "pts": 6
     },
