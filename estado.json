@@ -729,17 +729,17 @@
      "pts": 35
     },
     {
-     "dg": 28,
+     "dg": 27,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
      "g": 10,
-     "gc": 13,
-     "gf": 41,
+     "gc": 16,
+     "gf": 43,
      "id": "1140",
      "nombre": "La Mancha A",
      "nuestro": false,
-     "p": 1,
-     "pj": 12,
+     "p": 2,
+     "pj": 13,
      "pos": 2,
      "pts": 31
     },
@@ -774,6 +774,21 @@
      "pts": 25
     },
     {
+     "dg": 4,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 7,
+     "gc": 30,
+     "gf": 34,
+     "id": "15328636",
+     "nombre": "Ciudad de los Ángeles B",
+     "nuestro": true,
+     "p": 4,
+     "pj": 13,
+     "pos": 5,
+     "pts": 23
+    },
+    {
      "dg": 23,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000047865_3583%20EMF%20ALUCHE.jpg",
@@ -785,7 +800,7 @@
      "nuestro": false,
      "p": 5,
      "pj": 13,
-     "pos": 5,
+     "pos": 6,
      "pts": 20
     },
     {
@@ -800,7 +815,7 @@
      "nuestro": false,
      "p": 5,
      "pj": 13,
-     "pos": 6,
+     "pos": 7,
      "pts": 20
     },
     {
@@ -813,21 +828,6 @@
      "id": "2712737",
      "nombre": "Villaverde Bajo B",
      "nuestro": false,
-     "p": 4,
-     "pj": 12,
-     "pos": 7,
-     "pts": 20
-    },
-    {
-     "dg": 3,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 6,
-     "gc": 28,
-     "gf": 31,
-     "id": "15328636",
-     "nombre": "Ciudad de los Ángeles B",
-     "nuestro": true,
      "p": 4,
      "pj": 12,
      "pos": 8,
@@ -864,18 +864,33 @@
      "pts": 17
     },
     {
-     "dg": -2,
+     "dg": -20,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345714_juventud.png",
+     "g": 5,
+     "gc": 48,
+     "gf": 28,
+     "id": "300220",
+     "nombre": "Esc.F. Juventud Madrid B",
+     "nuestro": false,
+     "p": 7,
+     "pj": 13,
+     "pos": 11,
+     "pts": 16
+    },
+    {
+     "dg": -3,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011589039_MOSCARDO.png",
      "g": 4,
-     "gc": 28,
-     "gf": 26,
+     "gc": 31,
+     "gf": 28,
      "id": "15283750",
      "nombre": "Colonia Moscardo C",
      "nuestro": false,
-     "p": 6,
-     "pj": 12,
-     "pos": 11,
+     "p": 7,
+     "pj": 13,
+     "pos": 12,
      "pts": 14
     },
     {
@@ -890,38 +905,8 @@
      "nuestro": false,
      "p": 7,
      "pj": 13,
-     "pos": 12,
-     "pts": 14
-    },
-    {
-     "dg": -21,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014345714_juventud.png",
-     "g": 4,
-     "gc": 46,
-     "gf": 25,
-     "id": "300220",
-     "nombre": "Esc.F. Juventud Madrid B",
-     "nuestro": false,
-     "p": 7,
-     "pj": 12,
      "pos": 13,
-     "pts": 13
-    },
-    {
-     "dg": -22,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011006784_Logo.png",
-     "g": 4,
-     "gc": 49,
-     "gf": 27,
-     "id": "10656336",
-     "nombre": "Nuevo Versalles-Loranca C",
-     "nuestro": false,
-     "p": 9,
-     "pj": 13,
-     "pos": 14,
-     "pts": 12
+     "pts": 14
     },
     {
      "dg": -10,
@@ -934,6 +919,21 @@
      "nombre": "San Cristobal de los Angeles A",
      "nuestro": false,
      "p": 7,
+     "pj": 13,
+     "pos": 14,
+     "pts": 12
+    },
+    {
+     "dg": -22,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011006784_Logo.png",
+     "g": 4,
+     "gc": 49,
+     "gf": 27,
+     "id": "10656336",
+     "nombre": "Nuevo Versalles-Loranca C",
+     "nuestro": false,
+     "p": 9,
      "pj": 13,
      "pos": 15,
      "pts": 12
@@ -2100,17 +2100,17 @@
      "pts": 17
     },
     {
-     "dg": 7,
+     "dg": 4,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
      "g": 5,
-     "gc": 15,
+     "gc": 18,
      "gf": 22,
      "id": "10652341",
      "nombre": "Racing de Villaverde A",
      "nuestro": false,
-     "p": 1,
-     "pj": 8,
+     "p": 2,
+     "pj": 9,
      "pos": 5,
      "pts": 17
     },
@@ -2130,21 +2130,6 @@
      "pts": 16
     },
     {
-     "dg": -3,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 4,
-     "gc": 31,
-     "gf": 28,
-     "id": "15328645",
-     "nombre": "Ciudad de los Ángeles A",
-     "nuestro": true,
-     "p": 4,
-     "pj": 9,
-     "pos": 7,
-     "pts": 13
-    },
-    {
      "dg": 8,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010963772_5146_asoc.retiro_sur.jpg",
@@ -2156,6 +2141,21 @@
      "nuestro": false,
      "p": 3,
      "pj": 8,
+     "pos": 7,
+     "pts": 13
+    },
+    {
+     "dg": -3,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 4,
+     "gc": 31,
+     "gf": 28,
+     "id": "15328645",
+     "nombre": "Ciudad de los Ángeles A",
+     "nuestro": true,
+     "p": 4,
+     "pj": 9,
      "pos": 8,
      "pts": 13
     },
@@ -2175,19 +2175,19 @@
      "pts": 10
     },
     {
-     "dg": -14,
+     "dg": -11,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
-     "g": 2,
+     "g": 3,
      "gc": 36,
-     "gf": 22,
+     "gf": 25,
      "id": "680374",
      "nombre": "La Mancha A",
      "nuestro": false,
      "p": 5,
-     "pj": 8,
+     "pj": 9,
      "pos": 10,
-     "pts": 7
+     "pts": 10
     },
     {
      "dg": -9,
@@ -2220,21 +2220,6 @@
      "pts": 5
     },
     {
-     "dg": -36,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010857942_1330_ALZOLA.jpg",
-     "g": 1,
-     "gc": 54,
-     "gf": 18,
-     "id": "846698",
-     "nombre": "Alzola-Halcones A",
-     "nuestro": false,
-     "p": 8,
-     "pj": 9,
-     "pos": 13,
-     "pts": 3
-    },
-    {
      "dg": -7,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258198_C.D._GOYA.png",
@@ -2243,6 +2228,21 @@
      "gf": 26,
      "id": "15292320",
      "nombre": "Goya B",
+     "nuestro": false,
+     "p": 8,
+     "pj": 9,
+     "pos": 13,
+     "pts": 3
+    },
+    {
+     "dg": -36,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010857942_1330_ALZOLA.jpg",
+     "g": 1,
+     "gc": 54,
+     "gf": 18,
+     "id": "846698",
+     "nombre": "Alzola-Halcones A",
      "nuestro": false,
      "p": 8,
      "pj": 9,
@@ -2256,98 +2256,113 @@
   "https://www.elbalondemadrid.es/competicion/26738300/grupo/26738319/jornadas": {
    "filas": [
     {
-     "dg": 18,
+     "dg": 19,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
-     "g": 9,
-     "gc": 13,
-     "gf": 31,
+     "g": 10,
+     "gc": 16,
+     "gf": 35,
      "id": "946",
      "nombre": "Orcasitas B",
      "nuestro": false,
      "p": 1,
-     "pj": 10,
+     "pj": 11,
      "pos": 1,
-     "pts": 27
+     "pts": 30
     },
     {
-     "dg": 11,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
-     "g": 8,
-     "gc": 20,
-     "gf": 31,
-     "id": "12858097",
-     "nombre": "Inter Promesas",
-     "nuestro": false,
-     "p": 2,
-     "pj": 10,
-     "pos": 2,
-     "pts": 24
-    },
-    {
-     "dg": 36,
+     "dg": 39,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
-     "g": 7,
-     "gc": 12,
-     "gf": 48,
+     "g": 8,
+     "gc": 13,
+     "gf": 52,
      "id": "2157",
      "nombre": "San Fermin A",
      "nuestro": false,
      "p": 2,
-     "pj": 10,
-     "pos": 3,
-     "pts": 22
-    },
-    {
-     "dg": 13,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000086011_1966_EF_AV_LA_CHIMENEA.JPG",
-     "g": 6,
-     "gc": 16,
-     "gf": 29,
-     "id": "1098",
-     "nombre": "Esc. Fut. A.V. la Chimenea",
-     "nuestro": false,
-     "p": 3,
-     "pj": 10,
-     "pos": 4,
-     "pts": 19
+     "pj": 11,
+     "pos": 2,
+     "pts": 25
     },
     {
      "dg": 11,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 5,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
+     "g": 8,
      "gc": 21,
      "gf": 32,
+     "id": "12858097",
+     "nombre": "Inter Promesas",
+     "nuestro": false,
+     "p": 2,
+     "pj": 11,
+     "pos": 3,
+     "pts": 25
+    },
+    {
+     "dg": 18,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 6,
+     "gc": 21,
+     "gf": 39,
      "id": "6818931",
      "nombre": "Ciudad de los Ángeles B",
      "nuestro": true,
      "p": 2,
-     "pj": 10,
+     "pj": 11,
+     "pos": 4,
+     "pts": 21
+    },
+    {
+     "dg": 10,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000086011_1966_EF_AV_LA_CHIMENEA.JPG",
+     "g": 6,
+     "gc": 20,
+     "gf": 30,
+     "id": "1098",
+     "nombre": "Esc. Fut. A.V. la Chimenea",
+     "nuestro": false,
+     "p": 4,
+     "pj": 11,
      "pos": 5,
-     "pts": 18
+     "pts": 19
     },
     {
      "dg": 7,
-     "e": 2,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
+     "g": 6,
+     "gc": 13,
+     "gf": 20,
+     "id": "1139",
+     "nombre": "La Mancha",
+     "nuestro": false,
+     "p": 4,
+     "pj": 11,
+     "pos": 6,
+     "pts": 19
+    },
+    {
+     "dg": 7,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039101_4308-rosales.jpg",
      "g": 5,
-     "gc": 17,
-     "gf": 24,
+     "gc": 18,
+     "gf": 25,
      "id": "2733",
      "nombre": "Los Rosales de Villaverde",
      "nuestro": false,
      "p": 3,
-     "pj": 10,
-     "pos": 6,
-     "pts": 17
+     "pj": 11,
+     "pos": 7,
+     "pts": 18
     },
     {
      "dg": 11,
-     "e": 1,
+     "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
      "g": 5,
      "gc": 10,
@@ -2356,28 +2371,13 @@
      "nombre": "Villaverde Bajo B",
      "nuestro": false,
      "p": 4,
-     "pj": 10,
-     "pos": 7,
-     "pts": 16
-    },
-    {
-     "dg": 6,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
-     "g": 5,
-     "gc": 12,
-     "gf": 18,
-     "id": "1139",
-     "nombre": "La Mancha",
-     "nuestro": false,
-     "p": 4,
-     "pj": 10,
+     "pj": 11,
      "pos": 8,
-     "pts": 16
+     "pts": 17
     },
     {
      "dg": 8,
-     "e": 2,
+     "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
      "g": 4,
      "gc": 20,
@@ -2386,112 +2386,112 @@
      "nombre": "Racing de Villaverde B",
      "nuestro": false,
      "p": 4,
-     "pj": 10,
+     "pj": 11,
      "pos": 9,
-     "pts": 14
+     "pts": 15
     },
     {
      "dg": -1,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010857942_1330_ALZOLA.jpg",
-     "g": 4,
-     "gc": 26,
-     "gf": 25,
-     "id": "300590",
-     "nombre": "Alzola-Halcones B",
-     "nuestro": false,
-     "p": 6,
-     "pj": 10,
-     "pos": 10,
-     "pts": 12
-    },
-    {
-     "dg": -5,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014276396_BOETT___VILLAVERDE.png",
-     "g": 3,
+     "g": 4,
      "gc": 22,
-     "gf": 17,
+     "gf": 21,
      "id": "21429671",
      "nombre": "Sad Villaverde Boetticher",
      "nuestro": false,
      "p": 5,
-     "pj": 10,
+     "pj": 11,
+     "pos": 10,
+     "pts": 14
+    },
+    {
+     "dg": -2,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010857942_1330_ALZOLA.jpg",
+     "g": 4,
+     "gc": 28,
+     "gf": 26,
+     "id": "300590",
+     "nombre": "Alzola-Halcones B",
+     "nuestro": false,
+     "p": 7,
+     "pj": 11,
      "pos": 11,
-     "pts": 11
+     "pts": 12
     },
     {
      "dg": -17,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011589039_MOSCARDO.png",
      "g": 3,
-     "gc": 36,
-     "gf": 19,
+     "gc": 37,
+     "gf": 20,
      "id": "6796354",
      "nombre": "Colonia Moscardo C",
      "nuestro": false,
      "p": 7,
-     "pj": 10,
+     "pj": 11,
      "pos": 12,
-     "pts": 9
+     "pts": 10
     },
     {
      "dg": -17,
-     "e": 0,
+     "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012175523_IMG_3302.png",
      "g": 3,
-     "gc": 24,
-     "gf": 7,
+     "gc": 25,
+     "gf": 8,
      "id": "24319270",
      "nombre": "Sad Spain Football Academy Fc",
      "nuestro": false,
      "p": 7,
-     "pj": 10,
+     "pj": 11,
      "pos": 13,
-     "pts": 9
+     "pts": 10
     },
     {
-     "dg": -20,
+     "dg": -21,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012202365_Captura_de_pantalla_2026_08_03_132547.png",
      "g": 2,
-     "gc": 36,
-     "gf": 16,
+     "gc": 40,
+     "gf": 19,
      "id": "15273163",
      "nombre": "Rocio Leganes B",
      "nuestro": false,
-     "p": 7,
-     "pj": 10,
+     "p": 8,
+     "pj": 11,
      "pos": 14,
      "pts": 7
     },
     {
-     "dg": -23,
+     "dg": -27,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000096878_EQUIPO_LEGASUR.jpg",
      "g": 2,
-     "gc": 41,
+     "gc": 45,
      "gf": 18,
      "id": "21430705",
      "nombre": "Legasur-Rayo B",
      "nuestro": false,
-     "p": 7,
-     "pj": 10,
+     "p": 8,
+     "pj": 11,
      "pos": 15,
      "pts": 7
     },
     {
-     "dg": -38,
+     "dg": -45,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
      "g": 1,
-     "gc": 49,
+     "gc": 56,
      "gf": 11,
      "id": "24026726",
      "nombre": "Santiago Apóstol Villaverde",
      "nuestro": false,
-     "p": 8,
-     "pj": 10,
+     "p": 9,
+     "pj": 11,
      "pos": 16,
      "pts": 4
     }
@@ -2577,6 +2577,21 @@
      "pts": 21
     },
     {
+     "dg": 0,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
+     "g": 6,
+     "gc": 28,
+     "gf": 28,
+     "id": "15282934",
+     "nombre": "Orcasitas B",
+     "nuestro": false,
+     "p": 3,
+     "pj": 10,
+     "pos": 6,
+     "pts": 19
+    },
+    {
      "dg": 12,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
@@ -2588,23 +2603,23 @@
      "nuestro": false,
      "p": 4,
      "pj": 10,
-     "pos": 6,
+     "pos": 7,
      "pts": 16
     },
     {
-     "dg": -3,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
+     "dg": 17,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012175523_IMG_3302.png",
      "g": 5,
      "gc": 27,
-     "gf": 24,
-     "id": "15282934",
-     "nombre": "Orcasitas B",
+     "gf": 44,
+     "id": "26719936",
+     "nombre": "Sad Spain Football Academy Fc",
      "nuestro": false,
-     "p": 3,
-     "pj": 9,
-     "pos": 7,
-     "pts": 16
+     "p": 5,
+     "pj": 10,
+     "pos": 8,
+     "pts": 15
     },
     {
      "dg": -1,
@@ -2618,66 +2633,51 @@
      "nuestro": false,
      "p": 5,
      "pj": 10,
-     "pos": 8,
+     "pos": 9,
      "pts": 13
     },
     {
-     "dg": 9,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012175523_IMG_3302.png",
-     "g": 4,
-     "gc": 26,
-     "gf": 35,
-     "id": "26719936",
-     "nombre": "Sad Spain Football Academy Fc",
-     "nuestro": false,
-     "p": 5,
-     "pj": 9,
-     "pos": 9,
-     "pts": 12
-    },
-    {
-     "dg": -15,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-     "g": 3,
-     "gc": 32,
-     "gf": 17,
-     "id": "17130686",
-     "nombre": "Santiago Apóstol Villaverde B",
-     "nuestro": false,
-     "p": 6,
-     "pj": 10,
-     "pos": 10,
-     "pts": 10
-    },
-    {
-     "dg": -15,
+     "dg": -13,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
-     "g": 3,
-     "gc": 31,
-     "gf": 16,
+     "g": 4,
+     "gc": 32,
+     "gf": 19,
      "id": "24009831",
      "nombre": "La Mancha B",
      "nuestro": false,
      "p": 5,
-     "pj": 9,
+     "pj": 10,
+     "pos": 10,
+     "pts": 13
+    },
+    {
+     "dg": -23,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
+     "g": 3,
+     "gc": 41,
+     "gf": 18,
+     "id": "17130686",
+     "nombre": "Santiago Apóstol Villaverde B",
+     "nuestro": false,
+     "p": 7,
+     "pj": 11,
      "pos": 11,
      "pts": 10
     },
     {
-     "dg": -4,
+     "dg": -7,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014267240_VILLAVERDE_SAN_ANDRES.png",
      "g": 2,
-     "gc": 22,
-     "gf": 18,
+     "gc": 26,
+     "gf": 19,
      "id": "6826484",
      "nombre": "Villaverde San Andres",
      "nuestro": false,
-     "p": 6,
-     "pj": 9,
+     "p": 7,
+     "pj": 10,
      "pos": 12,
      "pts": 7
     },
@@ -2712,17 +2712,17 @@
      "pts": 1
     },
     {
-     "dg": -52,
+     "dg": -54,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000039676_LogoNuevoEFUsera.jpg",
      "g": 0,
-     "gc": 65,
-     "gf": 13,
+     "gc": 68,
+     "gf": 14,
      "id": "334248",
      "nombre": "Escuela de Futbol Usera B",
      "nuestro": false,
-     "p": 9,
-     "pj": 10,
+     "p": 10,
+     "pj": 11,
      "pos": 15,
      "pts": 1
     }
@@ -2958,25 +2958,25 @@
    "https://www.elbalondemadrid.es/competicion/26737701/grupo/26737704/jornadas": {
     "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-14",
     "total": 34
    },
    "https://www.elbalondemadrid.es/competicion/26737718/grupo/26737723/jornadas": {
     "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-14",
     "total": 34
    },
    "https://www.elbalondemadrid.es/competicion/26737724/grupo/26737735/jornadas": {
     "actual": 13,
     "cursor": null,
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-14",
     "total": 34
    },
    "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas": {
-    "actual": 11,
+    "actual": 12,
     "cursor": null,
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-14",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26737768/grupo/26737795/jornadas": {
@@ -3012,7 +3012,7 @@
    "https://www.elbalondemadrid.es/competicion/26738300/grupo/26738319/jornadas": {
     "actual": 11,
     "cursor": null,
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-14",
     "total": 30
    },
    "https://www.elbalondemadrid.es/competicion/26738323/grupo/27131269/jornadas": {
@@ -3047,7 +3047,7 @@
  "partidos": {
   "5583074": {
    "acta": "https://www.elbalondemadrid.es/acta/5583074?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "COTORRUELO I (HA)VIA LUSITANA 5 · Madrid",
+   "campo": "COTORRUELO I (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014266052_MR.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-07",
@@ -3637,7 +3637,7 @@
   },
   "5583185": {
    "acta": "https://www.elbalondemadrid.es/acta/5583185?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014191144_escudo.jfif",
    "fecha": "2026-12-20",
@@ -3658,7 +3658,7 @@
   },
   "5583193": {
    "acta": "https://www.elbalondemadrid.es/acta/5583193?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "DEHESA MORATALAZ (HA)AVDA. DOCTOR GARCIA TAPIA 117 · Madrid",
+   "campo": "DEHESA MORATALAZ (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-17",
@@ -3679,7 +3679,7 @@
   },
   "5583202": {
    "acta": "https://www.elbalondemadrid.es/acta/5583202?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
    "fecha": "2027-01-24",
@@ -3700,7 +3700,7 @@
   },
   "5583210": {
    "acta": "https://www.elbalondemadrid.es/acta/5583210?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "C.D.M. LA CONCEPCIÓN (HA)CALLE DE JOSÉ DEL HIERRO 5 · Madrid",
+   "campo": "C.D.M. LA CONCEPCIÓN (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010995681_escudo_conce.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-31",
@@ -3745,7 +3745,7 @@
   },
   "5583236": {
    "acta": "https://www.elbalondemadrid.es/acta/5583236?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "CIUDAD DPTVA. FUND. RAYO VALLECANO 2 (HA)CALLE DEL RAYO VALLECANO DE MADRID 2 · Madrid",
+   "campo": "CIUDAD DPTVA. FUND. RAYO VALLECANO 2 (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-14",
@@ -3766,7 +3766,7 @@
   },
   "5583244": {
    "acta": "https://www.elbalondemadrid.es/acta/5583244?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000040925_EF_Arganda_3526.jpg",
    "fecha": "2027-02-21",
@@ -3787,7 +3787,7 @@
   },
   "5583253": {
    "acta": "https://www.elbalondemadrid.es/acta/5583253?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "ESC. FUT. CARABANCHEL 1 (HA) VIA LUSITANA 19 · Madrid",
+   "campo": "ESC. FUT. CARABANCHEL 1 (HA) ",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011195225_WhatsApp_Image_2022_07_21_at_07.43.24.jpeg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-28",
@@ -3808,7 +3808,7 @@
   },
   "5583261": {
    "acta": "https://www.elbalondemadrid.es/acta/5583261?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011601593_ESCUDO_AD_TORREJON.png",
    "fecha": "2027-03-07",
@@ -3829,7 +3829,7 @@
   },
   "5583270": {
    "acta": "https://www.elbalondemadrid.es/acta/5583270?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "CAMPO VALDEBERNARDO 1 (HA) AVDA. DE LA AURORA BOREAL, 4 · Madrid",
+   "campo": "CAMPO VALDEBERNARDO 1 (HA) ",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011122324_FONDO_BLANCO.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-03-14",
@@ -3850,7 +3850,7 @@
   },
   "5583278": {
    "acta": "https://www.elbalondemadrid.es/acta/5583278?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
    "fecha": "2027-03-21",
@@ -3871,7 +3871,7 @@
   },
   "5583287": {
    "acta": "https://www.elbalondemadrid.es/acta/5583287?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "COLEGIO SANTO DOMINGO SAVIO (HA)CALLE SANTO DOMINGO SAVIO 2 · Madrid",
+   "campo": "COLEGIO SANTO DOMINGO SAVIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258150_ESC_C.D._DOSA__1_.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-04",
@@ -3892,7 +3892,7 @@
   },
   "5583295": {
    "acta": "https://www.elbalondemadrid.es/acta/5583295?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
    "fecha": "2027-04-11",
@@ -3937,7 +3937,7 @@
   },
   "5583312": {
    "acta": "https://www.elbalondemadrid.es/acta/5583312?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012187655_ESCUDO_modified.png",
    "fecha": "2027-04-25",
@@ -3958,7 +3958,7 @@
   },
   "5583321": {
    "acta": "https://www.elbalondemadrid.es/acta/5583321?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "CIUDAD DPTVA. FUND. RAYO VALLECANO 2 (HA)CALLE DEL RAYO VALLECANO DE MADRID 2 · Madrid",
+   "campo": "CIUDAD DPTVA. FUND. RAYO VALLECANO 2 (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-02",
@@ -3979,7 +3979,7 @@
   },
   "5583329": {
    "acta": "https://www.elbalondemadrid.es/acta/5583329?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010921189_3528_TAJAMAR.jpg",
    "fecha": "2027-05-09",
@@ -4000,7 +4000,7 @@
   },
   "5583338": {
    "acta": "https://www.elbalondemadrid.es/acta/5583338?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "SAN LAMBERTO - Bº. LA ELIPA (HA)CALLE SAN LAMBERTO S/N · Madrid",
+   "campo": "SAN LAMBERTO - Bº. LA ELIPA (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014191144_escudo.jfif",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-16",
@@ -4021,7 +4021,7 @@
   },
   "5583346": {
    "acta": "https://www.elbalondemadrid.es/acta/5583346?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
    "fecha": "2027-05-23",
@@ -4042,7 +4042,7 @@
   },
   "5583355": {
    "acta": "https://www.elbalondemadrid.es/acta/5583355?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "MUNICIPAL SAN BLAS 1 (HA)AVDA. DE GUADALAJARA 16 · Madrid",
+   "campo": "MUNICIPAL SAN BLAS 1 (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-30",
@@ -4063,7 +4063,7 @@
   },
   "5583363": {
    "acta": "https://www.elbalondemadrid.es/acta/5583363?temporada=22&competicion=26737718&grupo=26737723",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010995681_escudo_conce.jpg",
    "fecha": "2027-06-06",
@@ -4647,7 +4647,10 @@
     "8961562",
     "C.D. CIUDAD LOS ANGELES 'A'"
    ],
-   "pos": null,
+   "pos": [
+    10,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
@@ -5380,7 +5383,10 @@
     "15328645",
     "C.D. CIUDAD LOS ANGELES 'A'"
    ],
-   "pos": null,
+   "pos": [
+    8,
+    2
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738132/grupo/26738138/jornadas",
    "visitante": [
@@ -6210,7 +6216,10 @@
     "13538235",
     "C.D. CIUDAD LOS ANGELES 'A'"
    ],
-   "pos": null,
+   "pos": [
+    16,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
@@ -7182,7 +7191,10 @@
     2,
     5
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    3
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737724/grupo/26737735/jornadas",
    "visitante": [
     "15328636",
@@ -7191,7 +7203,7 @@
   },
   "5614614": {
    "acta": "https://www.elbalondemadrid.es/acta/5614614?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011589039_MOSCARDO.png",
    "fecha": "2026-12-20",
@@ -7212,7 +7224,7 @@
   },
   "5614622": {
    "acta": "https://www.elbalondemadrid.es/acta/5614622?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "COLONIA ZOFIO (HA)CALLE RICARDO BELTRAN Y ROZPIDE 12 · Madrid",
+   "campo": "COLONIA ZOFIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000039676_LogoNuevoEFUsera.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-17",
@@ -7233,7 +7245,7 @@
   },
   "5614631": {
    "acta": "https://www.elbalondemadrid.es/acta/5614631?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000000580_3275-san cristobal.jpg",
    "fecha": "2027-01-24",
@@ -7254,7 +7266,7 @@
   },
   "5614639": {
    "acta": "https://www.elbalondemadrid.es/acta/5614639?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. ENTREVIAS 1 (HA)RONDA DEL SUR 4 · Madrid",
+   "campo": "PVO. ENTREVIAS 1 (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014345714_juventud.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-30",
@@ -7275,7 +7287,7 @@
   },
   "5614656": {
    "acta": "https://www.elbalondemadrid.es/acta/5614656?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg",
    "fecha": "2027-02-07",
@@ -7296,7 +7308,7 @@
   },
   "5614665": {
    "acta": "https://www.elbalondemadrid.es/acta/5614665?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. DE ALUCHE (HA)AVDA. DE LAS AGUILAS 14 · Madrid",
+   "campo": "PVO. DE ALUCHE (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000047865_3583 EMF ALUCHE.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-14",
@@ -7317,7 +7329,7 @@
   },
   "5614673": {
    "acta": "https://www.elbalondemadrid.es/acta/5614673?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000044359_ESCUDO UNION 2000.JPG",
    "fecha": "2027-02-21",
@@ -7338,7 +7350,7 @@
   },
   "5614682": {
    "acta": "https://www.elbalondemadrid.es/acta/5614682?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)AVDA. DE LOS ROSALES 133 · Madrid",
+   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-28",
@@ -7359,7 +7371,7 @@
   },
   "5614690": {
    "acta": "https://www.elbalondemadrid.es/acta/5614690?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011206462_fundacion_esc.jpg",
    "fecha": "2027-03-07",
@@ -7380,7 +7392,7 @@
   },
   "5614699": {
    "acta": "https://www.elbalondemadrid.es/acta/5614699?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "BOADILLA - PVO. MUNICIPAL ANGEL NIETO 2 (HA) CTRA. DE BOADILLA A POZUELO KM. 1,400 · Boadilla Del Monte",
+   "campo": "BOADILLA - PVO. MUNICIPAL ANGEL NIETO 2 (HA) ",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265980_nuevo_boadilla.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-03-14",
@@ -7401,7 +7413,7 @@
   },
   "5614707": {
    "acta": "https://www.elbalondemadrid.es/acta/5614707?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014268810_arganzuela.png",
    "fecha": "2027-03-21",
@@ -7422,7 +7434,7 @@
   },
   "5614716": {
    "acta": "https://www.elbalondemadrid.es/acta/5614716?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "ASOC. VEC. ORCASITAS (H.A.)CAMINO VIEJO DE VILLAVERDE S/N · Madrid",
+   "campo": "ASOC. VEC. ORCASITAS (H.A.)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-04",
@@ -7443,7 +7455,7 @@
   },
   "5614724": {
    "acta": "https://www.elbalondemadrid.es/acta/5614724?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000040310_3703_VILLAVERDE BAJO.jpg",
    "fecha": "2027-04-11",
@@ -7464,7 +7476,7 @@
   },
   "5614733": {
    "acta": "https://www.elbalondemadrid.es/acta/5614733?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "LA PERLA (HA)CALLE DEL CORINDÓN 3 · Madrid",
+   "campo": "LA PERLA (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012187655_ESCUDO_modified.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-18",
@@ -7485,7 +7497,7 @@
   },
   "5614741": {
    "acta": "https://www.elbalondemadrid.es/acta/5614741?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011006784_Logo.png",
    "fecha": "2027-04-25",
@@ -7506,7 +7518,7 @@
   },
   "5614750": {
    "acta": "https://www.elbalondemadrid.es/acta/5614750?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)AVDA. DE LOS ROSALES 133 · Madrid",
+   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000054928_Racing_Villaverde.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-02",
@@ -7527,7 +7539,7 @@
   },
   "5614758": {
    "acta": "https://www.elbalondemadrid.es/acta/5614758?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
    "fecha": "2027-05-09",
@@ -7548,7 +7560,7 @@
   },
   "5614767": {
    "acta": "https://www.elbalondemadrid.es/acta/5614767?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "ROMAN VALERO (HA)CALLE DE ANDRES ARTEAGA 1 · Madrid",
+   "campo": "ROMAN VALERO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011589039_MOSCARDO.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-16",
@@ -7569,7 +7581,7 @@
   },
   "5614775": {
    "acta": "https://www.elbalondemadrid.es/acta/5614775?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000039676_LogoNuevoEFUsera.jpg",
    "fecha": "2027-05-23",
@@ -7590,7 +7602,7 @@
   },
   "5614784": {
    "acta": "https://www.elbalondemadrid.es/acta/5614784?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "SAN CRISTOBAL (HA)CALLE DE ROCAFORT S/N · Madrid",
+   "campo": "SAN CRISTOBAL (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000000580_3275-san cristobal.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-30",
@@ -7611,7 +7623,7 @@
   },
   "5614792": {
    "acta": "https://www.elbalondemadrid.es/acta/5614792?temporada=22&competicion=26737724&grupo=26737735",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014345714_juventud.png",
    "fecha": "2027-06-06",
@@ -8305,12 +8317,12 @@
   },
   "5628311": {
    "acta": "https://www.elbalondemadrid.es/acta/5628311?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
    "fecha": "2026-12-20",
    "grupo": "Segunda Aficionado Grupo 20",
-   "hora": null,
+   "hora": "13:30",
    "jornada": 12,
    "local": [
     "6818931",
@@ -8326,7 +8338,7 @@
   },
   "5628318": {
    "acta": "https://www.elbalondemadrid.es/acta/5628318?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "IDB PARQUE LINEAL DEL MANZANARES - VICTORIANO GONZALEZ (H.A.)CALLE DE EMBAJADORES 340 (CAJA MÁGICA) · Madrid",
+   "campo": "IDB PARQUE LINEAL DEL MANZANARES - VICTORIANO GONZALEZ (H.A.)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-17",
@@ -8347,7 +8359,7 @@
   },
   "5628326": {
    "acta": "https://www.elbalondemadrid.es/acta/5628326?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000086011_1966_EF_AV_LA_CHIMENEA.JPG",
    "fecha": "2027-01-24",
@@ -8368,7 +8380,7 @@
   },
   "5628333": {
    "acta": "https://www.elbalondemadrid.es/acta/5628333?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PUERTO RICO (HA)CALLE DE GAINZA S/N · Madrid",
+   "campo": "PUERTO RICO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-31",
@@ -8389,7 +8401,7 @@
   },
   "5628348": {
    "acta": "https://www.elbalondemadrid.es/acta/5628348?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000039101_4308-rosales.jpg",
    "fecha": "2027-02-07",
@@ -8410,7 +8422,7 @@
   },
   "5628356": {
    "acta": "https://www.elbalondemadrid.es/acta/5628356?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "BOETTICHER (HA)PASEO TALLERES 1 · Madrid",
+   "campo": "BOETTICHER (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014276396_BOETT___VILLAVERDE.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-14",
@@ -8431,7 +8443,7 @@
   },
   "5628363": {
    "acta": "https://www.elbalondemadrid.es/acta/5628363?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012187655_ESCUDO_modified.png",
    "fecha": "2027-02-21",
@@ -8452,7 +8464,7 @@
   },
   "5628371": {
    "acta": "https://www.elbalondemadrid.es/acta/5628371?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)AVDA. DE LOS ROSALES 133 · Madrid",
+   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000054928_Racing_Villaverde.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-28",
@@ -8473,7 +8485,7 @@
   },
   "5628378": {
    "acta": "https://www.elbalondemadrid.es/acta/5628378?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
    "fecha": "2027-03-07",
@@ -8494,7 +8506,7 @@
   },
   "5628386": {
    "acta": "https://www.elbalondemadrid.es/acta/5628386?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "ROMAN VALERO (HA)CALLE DE ANDRES ARTEAGA 1 · Madrid",
+   "campo": "ROMAN VALERO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011589039_MOSCARDO.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-03-14",
@@ -8515,7 +8527,7 @@
   },
   "5628393": {
    "acta": "https://www.elbalondemadrid.es/acta/5628393?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012202365_Captura_de_pantalla_2026_08_03_132547.png",
    "fecha": "2027-03-21",
@@ -8536,7 +8548,7 @@
   },
   "5628401": {
    "acta": "https://www.elbalondemadrid.es/acta/5628401?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000040310_3703_VILLAVERDE BAJO.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-04",
@@ -8557,7 +8569,7 @@
   },
   "5628408": {
    "acta": "https://www.elbalondemadrid.es/acta/5628408?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012175523_IMG_3302.png",
    "fecha": "2027-04-11",
@@ -8578,7 +8590,7 @@
   },
   "5628416": {
    "acta": "https://www.elbalondemadrid.es/acta/5628416?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "LEGANES - PTE. DETERMINAR POR AYUNTAMIENTOLEGANÉS · Leganés",
+   "campo": "LEGANES - PTE. DETERMINAR POR AYUNTAMIENTO",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000096878_EQUIPO_LEGASUR.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-18",
@@ -8599,7 +8611,7 @@
   },
   "5628423": {
    "acta": "https://www.elbalondemadrid.es/acta/5628423?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
    "fecha": "2027-04-25",
@@ -8620,7 +8632,7 @@
   },
   "5628431": {
    "acta": "https://www.elbalondemadrid.es/acta/5628431?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PRADOLONGO - DAVID GLEZ. RUBIO (HA)CALLE DEL DR. TOLOSA LATOUR S/N · Madrid",
+   "campo": "PRADOLONGO - DAVID GLEZ. RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-02",
@@ -8641,7 +8653,7 @@
   },
   "5628438": {
    "acta": "https://www.elbalondemadrid.es/acta/5628438?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
    "fecha": "2027-05-09",
@@ -8662,7 +8674,7 @@
   },
   "5628446": {
    "acta": "https://www.elbalondemadrid.es/acta/5628446?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "MUNICIPAL LA CHIMENEA (HA)CALLE DE HERMENEGILDO BIELSA S/N · Madrid",
+   "campo": "MUNICIPAL LA CHIMENEA (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000086011_1966_EF_AV_LA_CHIMENEA.JPG",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-16",
@@ -8683,7 +8695,7 @@
   },
   "5628453": {
    "acta": "https://www.elbalondemadrid.es/acta/5628453?temporada=22&competicion=26738300&grupo=26738319",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010857942_1330_ALZOLA.jpg",
    "fecha": "2027-05-23",
@@ -10309,12 +10321,12 @@
   },
   "5646116": {
    "acta": "https://www.elbalondemadrid.es/acta/5646116?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
    "fecha": "2026-12-20",
    "grupo": "Preferente Aficionado Grupo 3",
-   "hora": null,
+   "hora": "11:30",
    "jornada": 14,
    "local": [
     "2856",
@@ -10330,7 +10342,7 @@
   },
   "5646124": {
    "acta": "https://www.elbalondemadrid.es/acta/5646124?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. MORATALAZ (HA)CALLE VALDEBERNARDO 2 · Madrid",
+   "campo": "PVO. MORATALAZ (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011039719_escudo_aguilas___calidad.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-17",
@@ -10351,7 +10363,7 @@
   },
   "5646133": {
    "acta": "https://www.elbalondemadrid.es/acta/5646133?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011725872_Escudo_NPCF.png",
    "fecha": "2027-01-24",
@@ -10372,7 +10384,7 @@
   },
   "5646141": {
    "acta": "https://www.elbalondemadrid.es/acta/5646141?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "GETAFE - ARCAS DEL AGUA (HA)SENDA DE MAFALDA 2 · Getafe",
+   "campo": "GETAFE - ARCAS DEL AGUA (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010884819_escudo_definitivo_fepe_escudo_21_JULIO.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-01-31",
@@ -10393,7 +10405,7 @@
   },
   "5646158": {
    "acta": "https://www.elbalondemadrid.es/acta/5646158?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012219483_navbarApp.png",
    "fecha": "2027-02-07",
@@ -10414,7 +10426,7 @@
   },
   "5646167": {
    "acta": "https://www.elbalondemadrid.es/acta/5646167?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "ARGANDA - ESTADIO MUNICIPAL.(HB)AVDA. DE VALDEARGANDA 12 · Arganda Del Rey",
+   "campo": "ARGANDA - ESTADIO MUNICIPAL.(HB)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010849385_arganda66px.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-14",
@@ -10435,7 +10447,7 @@
   },
   "5646175": {
    "acta": "https://www.elbalondemadrid.es/acta/5646175?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012211011_Escudo_A.D.U._Carrascal__2_.png",
    "fecha": "2027-02-21",
@@ -10456,7 +10468,7 @@
   },
   "5646184": {
    "acta": "https://www.elbalondemadrid.es/acta/5646184?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "VILLACONEJOS (HA)CARRETERA A VILLARRUBIA S/N · Villaconejos",
+   "campo": "VILLACONEJOS (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012140781_1_C.D._Villaconejos.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-02-28",
@@ -10477,7 +10489,7 @@
   },
   "5646192": {
    "acta": "https://www.elbalondemadrid.es/acta/5646192?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000098133_escudo-rivas-fc.png",
    "fecha": "2027-03-07",
@@ -10498,7 +10510,7 @@
   },
   "5646201": {
    "acta": "https://www.elbalondemadrid.es/acta/5646201?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "ROMAN VALERO (HA)CALLE DE ANDRES ARTEAGA 1 · Madrid",
+   "campo": "ROMAN VALERO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011589039_MOSCARDO.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-03-14",
@@ -10519,7 +10531,7 @@
   },
   "5646209": {
    "acta": "https://www.elbalondemadrid.es/acta/5646209?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012141605_Escudo_EFAC_2022.png",
    "fecha": "2027-03-21",
@@ -10540,7 +10552,7 @@
   },
   "5646218": {
    "acta": "https://www.elbalondemadrid.es/acta/5646218?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PINTO - ESTADIO AMELIA DEL CASTILLO (HA)CALLE DOÑA MANOLITA S/N · Pinto",
+   "campo": "PINTO - ESTADIO AMELIA DEL CASTILLO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014268594_ciudad_pinto.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-04",
@@ -10561,7 +10573,7 @@
   },
   "5646226": {
    "acta": "https://www.elbalondemadrid.es/acta/5646226?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000040310_3703_VILLAVERDE BAJO.jpg",
    "fecha": "2027-04-11",
@@ -10582,7 +10594,7 @@
   },
   "5646235": {
    "acta": "https://www.elbalondemadrid.es/acta/5646235?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)AVDA. DE LOS ROSALES 133 · Madrid",
+   "campo": "IDB DAVID DIEZ DE LA CRUZ (ANTES CC LOS ROSALES - HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000054928_Racing_Villaverde.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-04-18",
@@ -10603,7 +10615,7 @@
   },
   "5646243": {
    "acta": "https://www.elbalondemadrid.es/acta/5646243?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
    "fecha": "2027-04-25",
@@ -10624,7 +10636,7 @@
   },
   "5646252": {
    "acta": "https://www.elbalondemadrid.es/acta/5646252?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "GETAFE - JUAN DE LA CIERVA 2 (HA)AVDA. JUAN DE BORBON S/N · Getafe",
+   "campo": "GETAFE - JUAN DE LA CIERVA 2 (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011874799_CDG_ESCUDO_RGB_02.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-02",
@@ -10645,7 +10657,7 @@
   },
   "5646260": {
    "acta": "https://www.elbalondemadrid.es/acta/5646260?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014345715_1ESC_S.D._DEL_POZO.png",
    "fecha": "2027-05-09",
@@ -10666,7 +10678,7 @@
   },
   "5646269": {
    "acta": "https://www.elbalondemadrid.es/acta/5646269?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "DEHESA MORATALAZ (HA)AVDA. DOCTOR GARCIA TAPIA 117 · Madrid",
+   "campo": "DEHESA MORATALAZ (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-16",
@@ -10687,7 +10699,7 @@
   },
   "5646277": {
    "acta": "https://www.elbalondemadrid.es/acta/5646277?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011039719_escudo_aguilas___calidad.jpg",
    "fecha": "2027-05-23",
@@ -10708,7 +10720,7 @@
   },
   "5646286": {
    "acta": "https://www.elbalondemadrid.es/acta/5646286?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PINTO - ESTADIO AMELIA DEL CASTILLO (HA)CALLE DOÑA MANOLITA S/N · Pinto",
+   "campo": "PINTO - ESTADIO AMELIA DEL CASTILLO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011725872_Escudo_NPCF.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2027-05-30",
@@ -10729,7 +10741,7 @@
   },
   "5646294": {
    "acta": "https://www.elbalondemadrid.es/acta/5646294?temporada=22&competicion=26737701&grupo=26737704",
-   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)CALLE DE LA ALIANZA 4 · Madrid",
+   "campo": "PVO. OROQUIETA - FELIX RUBIO (HA)",
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0010884819_escudo_definitivo_fepe_escudo_21_JULIO.jpg",
    "fecha": "2027-06-06",
@@ -11166,7 +11178,10 @@
     "3161",
     "C.D. ORCASUR SIN FRONTERAS 'A'"
    ],
-   "pos": null,
+   "pos": [
+    11,
+    9
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737768/grupo/26737795/jornadas",
    "visitante": [
@@ -11909,7 +11924,10 @@
     "8961563",
     "C.D. CIUDAD LOS ANGELES 'B'"
    ],
-   "pos": null,
+   "pos": [
+    1,
+    2
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738324/grupo/26738357/jornadas",
    "visitante": [
@@ -12497,7 +12515,10 @@
     "17146707",
     "C.D. CIUDAD LOS ANGELES"
    ],
-   "pos": null,
+   "pos": [
+    2,
+    null
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737943/grupo/27601481/jornadas",
    "visitante": [
@@ -12912,7 +12933,10 @@
     "24235825",
     "CDB UNION DEPORTIVA ARGANZUELA 'F'"
    ],
-   "pos": null,
+   "pos": [
+    2,
+    5
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738071/grupo/26738095/jornadas",
    "visitante": [
@@ -12933,7 +12957,10 @@
     "21430134",
     "C.D. CIUDAD LOS ANGELES 'C'"
    ],
-   "pos": null,
+   "pos": [
+    9,
+    10
+   ],
    "resultado": null,
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738071/grupo/26738095/jornadas",
    "visitante": [
