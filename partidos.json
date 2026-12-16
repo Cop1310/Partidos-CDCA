@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16 02:49",
+  "generado": "2026-12-16 17:35",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *09:00h* - Segunda Cadete Grupo 27\n📌 _Jornada 10_\n📍 Campo: Maris Stella\n⚽ *(11º)* Orcasur Sin Fronteras A - *(9º)* *_Ciudad de los Ángeles B_*\n\n⏰ *09:30h* - Preferente Alevín F-7 Grupo 6\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(7º)* *_Ciudad de los Ángeles A_* - *(2º)* Fundacion Leganes B\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C\n\n⏰ *13:00h* - Segunda Alevín F-7 Grupo 34- SAN CRISTOBAL\n📌 _Jornada 8_\n📍 Campo: San Cristobal\n⚽ *(2º)* Union Deportiva Arganzuela F - *(5º)* *_Ciudad de los Ángeles B_*\n\n⏰ *13:00h* - Segunda Alevín F-7 Grupo 34- SAN CRISTOBAL\n📌 _Jornada 8_\n📍 Campo: San Cristobal\n⚽ *(9º)* *_Ciudad de los Ángeles C_* - *(10º)* La Mancha C\n\n⏰ *13:30h* - Segunda Infantil Grupo 34\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(1º)* *_Ciudad de los Ángeles B_* - *(2º)* A.V. Caserio Perales B\n\n⏰ *15:00h* - Segunda Juvenil Grupo 13\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(13º)* *_Ciudad de los Ángeles C_* - *(6º)* Orcasitas B\n\n⏰ *17:00h* - Primera Juvenil Grupo 11\n📌 _Jornada 14_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(5º)* *_Ciudad de los Ángeles B_* - *(12º)* Colonia Moscardo C\n\n⏰ *19:00h* - Preferente Juvenil Grupo 5\n📌 _Jornada 14_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(1º)* *_Ciudad de los Ángeles A_* - *(16º)* Club de Atletismo los Olmos\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 20/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *11:30h* - Preferente Aficionado Grupo 3\n📌 _Jornada 14_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(13º)* *_Ciudad de los Ángeles A_* - *(15º)* E.D. Moratalaz B\n\n⏰ *13:30h* - Segunda Aficionado Grupo 20\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(4º)* *_Ciudad de los Ángeles B_* - *(6º)* La Mancha\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Primera Benjamín F-7 Grupo 36- SAN CRISTOBAL\n📌 _Jornada 8_\n📍 Campo: por confirmar\n⚽ *(2º)* *_Ciudad de los Ángeles_* - Descansa",
@@ -4108,7 +4108,72 @@
             6,
             2
           ],
-          "goles": [],
+          "goles": [
+            {
+              "minuto": 10,
+              "jugador": "JACOBO BAENA HENAO",
+              "equipo": "C.D. GOYA 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 28,
+              "jugador": "SAMUEL LUMBIER SIERRA",
+              "equipo": "C.D. GOYA 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 38,
+              "jugador": "OMAR TEJEDDINE DRAKA AJOUBAIR",
+              "equipo": "C.D. GOYA 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 41,
+              "jugador": "JACOBO BAENA HENAO",
+              "equipo": "C.D. GOYA 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 42,
+              "jugador": "OMAR TEJEDDINE DRAKA AJOUBAIR",
+              "equipo": "C.D. GOYA 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 44,
+              "jugador": "OMAR TEJEDDINE DRAKA AJOUBAIR",
+              "equipo": "C.D. GOYA 'B'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 7,
+              "jugador": "MARIO CHICHES ROMERO",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            },
+            {
+              "minuto": 34,
+              "jugador": "SAMUEL GONZÁLEZ MARÍN",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
           "tarjetas": []
         },
         {
@@ -4153,7 +4218,40 @@
             4,
             0
           ],
-          "goles": [],
+          "goles": [
+            {
+              "minuto": 4,
+              "jugador": "ABDELLAH ZAIDI BEN-SELLAM-KEBKOUI",
+              "equipo": "U.D. VELILLA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 16,
+              "jugador": "GABRIEL GIL RAMOS",
+              "equipo": "U.D. VELILLA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 19,
+              "jugador": "ABDELLAH ZAIDI BEN-SELLAM-KEBKOUI",
+              "equipo": "U.D. VELILLA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 23,
+              "jugador": "GABRIEL GIL RAMOS",
+              "equipo": "U.D. VELILLA 'A'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            }
+          ],
           "tarjetas": []
         },
         {
@@ -4170,61 +4268,61 @@
           ],
           "goles": [
             {
-              "minuto": 37,
-              "jugador": "ADRIAN CARRO FERNANDEZ",
               "equipo": "RECREATIVO CULTURAL NUEVO BERCIAL 'B'",
+              "jugador": "ADRIAN CARRO FERNANDEZ",
+              "lado": "local",
+              "minuto": 37,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "ARTURO PLAZA ESPINOSA",
+              "lado": "visitante",
               "minuto": 2,
-              "jugador": "ARTURO PLAZA ESPINOSA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "ARTURO PLAZA ESPINOSA",
+              "lado": "visitante",
               "minuto": 35,
-              "jugador": "ARTURO PLAZA ESPINOSA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "HECTOR LUCAS CASADO",
+              "lado": "visitante",
               "minuto": 40,
-              "jugador": "HECTOR LUCAS CASADO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "HECTOR LUCAS CASADO",
+              "lado": "visitante",
               "minuto": 54,
-              "jugador": "HECTOR LUCAS CASADO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 65,
-              "jugador": "ISMAEL MUHAMMAD ASIF AHMAD",
               "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "ISMAEL MUHAMMAD ASIF AHMAD",
+              "lado": "visitante",
+              "minuto": 65,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 32,
-              "jugador": "LUCAS SALVADOR GARCIA",
               "equipo": "RECREATIVO CULTURAL NUEVO BERCIAL 'B'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "jugador": "LUCAS SALVADOR GARCIA",
+              "lado": "local",
+              "minuto": 32,
+              "tipo": "amarilla"
             }
           ]
         },
@@ -4240,8 +4338,64 @@
             4,
             1
           ],
-          "goles": [],
-          "tarjetas": []
+          "goles": [
+            {
+              "minuto": 33,
+              "jugador": "MIGUEL BERMEJO GUTIERREZ",
+              "equipo": "RACING VILLAVERDE C.F. 'D'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 47,
+              "jugador": "ALVARO CABEZUELO ESTEVEZ",
+              "equipo": "RACING VILLAVERDE C.F. 'D'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 49,
+              "jugador": "AITOR RIO SALCEDO",
+              "equipo": "RACING VILLAVERDE C.F. 'D'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 60,
+              "jugador": "ALVARO CABEZUELO ESTEVEZ",
+              "equipo": "RACING VILLAVERDE C.F. 'D'",
+              "penalti": false,
+              "propia": false,
+              "lado": "local"
+            },
+            {
+              "minuto": 89,
+              "jugador": "MOHAMMED AMAZA",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+              "penalti": true,
+              "propia": false,
+              "lado": "visitante"
+            }
+          ],
+          "tarjetas": [
+            {
+              "minuto": 74,
+              "jugador": "MIGUEL BERMEJO GUTIERREZ",
+              "equipo": "RACING VILLAVERDE C.F. 'D'",
+              "tipo": "amarilla",
+              "lado": "local"
+            },
+            {
+              "minuto": 46,
+              "jugador": "DAVID MEDINA CARRETERO",
+              "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+              "tipo": "amarilla",
+              "lado": "visitante"
+            }
+          ]
         },
         {
           "fecha": "2026-12-12",
@@ -4537,37 +4691,37 @@
           ],
           "goles": [
             {
-              "minuto": 72,
+              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
               "jugador": "GABRIEL GOMEZ MEDINA",
-              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+              "lado": "local",
+              "minuto": 72,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 77,
+              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
               "jugador": "ALEXIS SAN MIGUEL HERRANZ",
-              "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+              "lado": "local",
+              "minuto": 77,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 74,
-              "jugador": "GUILLERMO GARCIA LOPEZ",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "jugador": "GUILLERMO GARCIA LOPEZ",
+              "lado": "visitante",
+              "minuto": 74,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 21,
-              "jugador": "YERAI RODRÍGUEZ PEREIRA",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "YERAI RODRÍGUEZ PEREIRA",
+              "lado": "visitante",
+              "minuto": 21,
+              "tipo": "amarilla"
             }
           ]
         },
@@ -4585,137 +4739,137 @@
           ],
           "goles": [
             {
-              "minuto": 40,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "ANGEL ALBERTO TORRES PADILLA",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
+              "lado": "local",
+              "minuto": 40,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 67,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "CARLOS RODRIGUEZ ALVAREZ",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
+              "lado": "local",
+              "minuto": 67,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
-              "minuto": 49,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
               "jugador": "FERNANDO ANTONIO CANAL RODRIGUEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "lado": "visitante",
+              "minuto": 49,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 59,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
               "jugador": "JAVIER ALVAREZ ZARCO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "lado": "visitante",
+              "minuto": 59,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 66,
-              "jugador": "CAMILO ALEXANDER CABEZA ORTEGA",
               "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "CAMILO ALEXANDER CABEZA ORTEGA",
+              "lado": "visitante",
+              "minuto": 66,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 28,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "SALVADOR DURAN GAVIRIA",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 28,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 49,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "ANGEL ALBERTO TORRES PADILLA",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 49,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 50,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "CARLOS RODRIGUEZ ALVAREZ",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 50,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 54,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "CARLOS QUESADA ALONSO",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 54,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 86,
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
               "jugador": "JAVIER PEREZ PARGARAY",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
-              "tipo": "roja",
-              "lado": "local"
-            },
-            {
-              "minuto": 89,
-              "jugador": "YAHYA AZARKAN",
-              "equipo": "A.J.D.C. LA MANCHA 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
-            },
-            {
-              "minuto": 19,
-              "jugador": "PEDRO CONTRERAS MADUEÑO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 23,
-              "jugador": "SALVATORE BASSO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 24,
-              "jugador": "JESUS FRAILE RUMI",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 27,
-              "jugador": "AARON ZAPATA GARCIA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 29,
-              "jugador": "JESUS FRAILE RUMI",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "roja",
-              "lado": "visitante"
-            },
-            {
-              "minuto": 59,
-              "jugador": "JUAN JOSE RODRIGUEZ CORREA",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
-            },
-            {
+              "lado": "local",
               "minuto": 86,
-              "jugador": "DANIEL RAMOS DIAZ",
+              "tipo": "roja"
+            },
+            {
+              "equipo": "A.J.D.C. LA MANCHA 'A'",
+              "jugador": "YAHYA AZARKAN",
+              "lado": "local",
+              "minuto": 89,
+              "tipo": "amarilla"
+            },
+            {
               "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "PEDRO CONTRERAS MADUEÑO",
+              "lado": "visitante",
+              "minuto": 19,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "SALVATORE BASSO",
+              "lado": "visitante",
+              "minuto": 23,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "JESUS FRAILE RUMI",
+              "lado": "visitante",
+              "minuto": 24,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "AARON ZAPATA GARCIA",
+              "lado": "visitante",
+              "minuto": 27,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "JESUS FRAILE RUMI",
+              "lado": "visitante",
+              "minuto": 29,
+              "tipo": "roja"
+            },
+            {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "JUAN JOSE RODRIGUEZ CORREA",
+              "lado": "visitante",
+              "minuto": 59,
+              "tipo": "amarilla"
+            },
+            {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+              "jugador": "DANIEL RAMOS DIAZ",
+              "lado": "visitante",
+              "minuto": 86,
+              "tipo": "amarilla"
             }
           ]
         }

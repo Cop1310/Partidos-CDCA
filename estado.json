@@ -5390,6 +5390,72 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258198_C.D._GOYA.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-12",
+   "goles": [
+    {
+     "equipo": "C.D. GOYA 'B'",
+     "jugador": "JACOBO BAENA HENAO",
+     "lado": "local",
+     "minuto": 10,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. GOYA 'B'",
+     "jugador": "SAMUEL LUMBIER SIERRA",
+     "lado": "local",
+     "minuto": 28,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. GOYA 'B'",
+     "jugador": "OMAR TEJEDDINE DRAKA AJOUBAIR",
+     "lado": "local",
+     "minuto": 38,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. GOYA 'B'",
+     "jugador": "JACOBO BAENA HENAO",
+     "lado": "local",
+     "minuto": 41,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. GOYA 'B'",
+     "jugador": "OMAR TEJEDDINE DRAKA AJOUBAIR",
+     "lado": "local",
+     "minuto": 42,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. GOYA 'B'",
+     "jugador": "OMAR TEJEDDINE DRAKA AJOUBAIR",
+     "lado": "local",
+     "minuto": 44,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARIO CHICHES ROMERO",
+     "lado": "visitante",
+     "minuto": 7,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "SAMUEL GONZÁLEZ MARÍN",
+     "lado": "visitante",
+     "minuto": 34,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Alevín F-7 Grupo 6",
    "hora": "12:00",
    "jornada": 9,
@@ -5405,6 +5471,7 @@
     6,
     2
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738132/grupo/26738138/jornadas",
    "visitante": [
     "15328645",
@@ -6223,6 +6290,40 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011583701_6A3C328C_DFD7_4844_9D17_14ACE9D1611A.jpeg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-12",
+   "goles": [
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "ABDELLAH ZAIDI BEN-SELLAM-KEBKOUI",
+     "lado": "local",
+     "minuto": 4,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "GABRIEL GIL RAMOS",
+     "lado": "local",
+     "minuto": 16,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "ABDELLAH ZAIDI BEN-SELLAM-KEBKOUI",
+     "lado": "local",
+     "minuto": 19,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "U.D. VELILLA 'A'",
+     "jugador": "GABRIEL GIL RAMOS",
+     "lado": "local",
+     "minuto": 23,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Infantil Grupo 5",
    "hora": "15:00",
    "jornada": 11,
@@ -6238,6 +6339,7 @@
     4,
     0
    ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas",
    "visitante": [
     "13538235",
@@ -9410,6 +9512,48 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0000054928_Racing_Villaverde.jpg",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-12",
+   "goles": [
+    {
+     "equipo": "RACING VILLAVERDE C.F. 'D'",
+     "jugador": "MIGUEL BERMEJO GUTIERREZ",
+     "lado": "local",
+     "minuto": 33,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING VILLAVERDE C.F. 'D'",
+     "jugador": "ALVARO CABEZUELO ESTEVEZ",
+     "lado": "local",
+     "minuto": 47,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING VILLAVERDE C.F. 'D'",
+     "jugador": "AITOR RIO SALCEDO",
+     "lado": "local",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "RACING VILLAVERDE C.F. 'D'",
+     "jugador": "ALVARO CABEZUELO ESTEVEZ",
+     "lado": "local",
+     "minuto": 60,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "MOHAMMED AMAZA",
+     "lado": "visitante",
+     "minuto": 89,
+     "penalti": true,
+     "propia": false
+    }
+   ],
    "grupo": "Segunda Juvenil Grupo 13",
    "hora": "16:45",
    "jornada": 11,
@@ -9424,6 +9568,22 @@
    "resultado": [
     4,
     1
+   ],
+   "tarjetas": [
+    {
+     "equipo": "RACING VILLAVERDE C.F. 'D'",
+     "jugador": "MIGUEL BERMEJO GUTIERREZ",
+     "lado": "local",
+     "minuto": 74,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'C'",
+     "jugador": "DAVID MEDINA CARRETERO",
+     "lado": "visitante",
+     "minuto": 46,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738323/grupo/27131269/jornadas",
    "visitante": [
