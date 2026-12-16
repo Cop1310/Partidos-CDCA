@@ -4619,6 +4619,32 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0011746248_ESCUDO_FONDO_BLANCO_removebg_preview__1_.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-13",
+   "goles": [
+    {
+     "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+     "jugador": "GABRIEL GOMEZ MEDINA",
+     "lado": "local",
+     "minuto": 72,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. SPORT VILLA DE VALLECAS 'A'",
+     "jugador": "ALEXIS SAN MIGUEL HERRANZ",
+     "lado": "local",
+     "minuto": 77,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "GUILLERMO GARCIA LOPEZ",
+     "lado": "visitante",
+     "minuto": 74,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Cadete Grupo 5",
    "hora": "20:00",
    "jornada": 11,
@@ -4630,7 +4656,19 @@
     11,
     9
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
+   "tarjetas": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "YERAI RODRÍGUEZ PEREIRA",
+     "lado": "visitante",
+     "minuto": 21,
+     "tipo": "amarilla"
+    }
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737742/grupo/26737747/jornadas",
    "visitante": [
     "8961562",
@@ -7183,6 +7221,48 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-13",
+   "goles": [
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "ANGEL ALBERTO TORRES PADILLA",
+     "lado": "local",
+     "minuto": 40,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "CARLOS RODRIGUEZ ALVAREZ",
+     "lado": "local",
+     "minuto": 67,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "FERNANDO ANTONIO CANAL RODRIGUEZ",
+     "lado": "visitante",
+     "minuto": 49,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "JAVIER ALVAREZ ZARCO",
+     "lado": "visitante",
+     "minuto": 59,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "CAMILO ALEXANDER CABEZA ORTEGA",
+     "lado": "visitante",
+     "minuto": 66,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Primera Juvenil Grupo 11",
    "hora": "21:00",
    "jornada": 13,
@@ -7197,6 +7277,99 @@
    "resultado": [
     2,
     3
+   ],
+   "tarjetas": [
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "SALVADOR DURAN GAVIRIA",
+     "lado": "local",
+     "minuto": 28,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "ANGEL ALBERTO TORRES PADILLA",
+     "lado": "local",
+     "minuto": 49,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "CARLOS RODRIGUEZ ALVAREZ",
+     "lado": "local",
+     "minuto": 50,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "CARLOS QUESADA ALONSO",
+     "lado": "local",
+     "minuto": 54,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "JAVIER PEREZ PARGARAY",
+     "lado": "local",
+     "minuto": 86,
+     "tipo": "roja"
+    },
+    {
+     "equipo": "A.J.D.C. LA MANCHA 'A'",
+     "jugador": "YAHYA AZARKAN",
+     "lado": "local",
+     "minuto": 89,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "PEDRO CONTRERAS MADUEÑO",
+     "lado": "visitante",
+     "minuto": 19,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "SALVATORE BASSO",
+     "lado": "visitante",
+     "minuto": 23,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "JESUS FRAILE RUMI",
+     "lado": "visitante",
+     "minuto": 24,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "AARON ZAPATA GARCIA",
+     "lado": "visitante",
+     "minuto": 27,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "JESUS FRAILE RUMI",
+     "lado": "visitante",
+     "minuto": 29,
+     "tipo": "roja"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "JUAN JOSE RODRIGUEZ CORREA",
+     "lado": "visitante",
+     "minuto": 59,
+     "tipo": "amarilla"
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "DANIEL RAMOS DIAZ",
+     "lado": "visitante",
+     "minuto": 86,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737724/grupo/26737735/jornadas",
    "visitante": [
@@ -11946,6 +12119,56 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014265964_BERCIAL.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "fecha": "2026-12-12",
+   "goles": [
+    {
+     "equipo": "RECREATIVO CULTURAL NUEVO BERCIAL 'B'",
+     "jugador": "ADRIAN CARRO FERNANDEZ",
+     "lado": "local",
+     "minuto": 37,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "ARTURO PLAZA ESPINOSA",
+     "lado": "visitante",
+     "minuto": 2,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "ARTURO PLAZA ESPINOSA",
+     "lado": "visitante",
+     "minuto": 35,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "HECTOR LUCAS CASADO",
+     "lado": "visitante",
+     "minuto": 40,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "HECTOR LUCAS CASADO",
+     "lado": "visitante",
+     "minuto": 54,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'B'",
+     "jugador": "ISMAEL MUHAMMAD ASIF AHMAD",
+     "lado": "visitante",
+     "minuto": 65,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Segunda Infantil Grupo 34",
    "hora": "15:15",
    "jornada": 9,
@@ -11960,6 +12183,15 @@
    "resultado": [
     1,
     5
+   ],
+   "tarjetas": [
+    {
+     "equipo": "RECREATIVO CULTURAL NUEVO BERCIAL 'B'",
+     "jugador": "LUCAS SALVADOR GARCIA",
+     "lado": "local",
+     "minuto": 32,
+     "tipo": "amarilla"
+    }
    ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738324/grupo/26738357/jornadas",
    "visitante": [
