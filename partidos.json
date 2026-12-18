@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-17 13:13",
+  "generado": "2026-12-18 12:52",
   "desde": "2026-12-19",
   "hasta": "2026-12-20",
   "texto": "Información sacada de la web El Balón de Madrid\n\n━━━━━━━━━━━━━━━━\n📅 *SÁBADO 19/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *09:00h* - Segunda Cadete Grupo 27\n📌 _Jornada 10_\n📍 Campo: Maris Stella\n⚽ *(11º)* Orcasur Sin Fronteras A - *(9º)* *_Ciudad de los Ángeles B_*\n\n⏰ *09:30h* - Preferente Alevín F-7 Grupo 6\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(7º)* *_Ciudad de los Ángeles A_* - *(2º)* Fundacion Leganes B\n\n⏰ *10:30h* - Preferente Cadete Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(11º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C\n\n⏰ *12:00h* - Preferente Infantil Grupo 5\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(16º)* *_Ciudad de los Ángeles A_* - *(5º)* Fundacion Rayo Vallecano C\n\n⏰ *13:00h* - Segunda Alevín F-7 Grupo 34- SAN CRISTOBAL\n📌 _Jornada 8_\n📍 Campo: San Cristobal\n⚽ *(2º)* Union Deportiva Arganzuela F - *(5º)* *_Ciudad de los Ángeles B_*\n\n⏰ *13:00h* - Segunda Alevín F-7 Grupo 34- SAN CRISTOBAL\n📌 _Jornada 8_\n📍 Campo: San Cristobal\n⚽ *(9º)* *_Ciudad de los Ángeles C_* - *(10º)* La Mancha C\n\n⏰ *13:30h* - Segunda Infantil Grupo 34\n📌 _Jornada 10_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(1º)* *_Ciudad de los Ángeles B_* - *(2º)* A.V. Caserio Perales B\n\n⏰ *15:00h* - Segunda Juvenil Grupo 13\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(13º)* *_Ciudad de los Ángeles C_* - *(6º)* Orcasitas B\n\n⏰ *17:00h* - Primera Juvenil Grupo 11\n📌 _Jornada 14_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(5º)* *_Ciudad de los Ángeles B_* - *(12º)* Colonia Moscardo C\n\n⏰ *19:00h* - Preferente Juvenil Grupo 5\n📌 _Jornada 14_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(1º)* *_Ciudad de los Ángeles A_* - *(16º)* Club de Atletismo los Olmos\n\n━━━━━━━━━━━━━━━━\n📅 *DOMINGO 20/12/2026*\n━━━━━━━━━━━━━━━━\n\n⏰ *11:30h* - Preferente Aficionado Grupo 3\n📌 _Jornada 14_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(13º)* *_Ciudad de los Ángeles A_* - *(15º)* E.D. Moratalaz B\n\n⏰ *13:30h* - Segunda Aficionado Grupo 20\n📌 _Jornada 12_\n📍 Campo: PVO. Oroquieta - Felix Rubio\n⚽ *(4º)* *_Ciudad de los Ángeles B_* - *(6º)* La Mancha\n\n━━━━━━━━━━━━━━━━\n📅 *PENDIENTE DE CONFIRMAR DÍA Y HORA*\n━━━━━━━━━━━━━━━━\n\n🏆 Primera Benjamín F-7 Grupo 36- SAN CRISTOBAL\n📌 _Jornada 8_\n📍 Campo: por confirmar\n⚽ *(2º)* *_Ciudad de los Ángeles_* - Descansa",
@@ -4039,79 +4039,79 @@
           ],
           "goles": [
             {
-              "minuto": 29,
-              "jugador": "PABLO RODRIGUEZ SANZ",
               "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
+              "jugador": "PABLO RODRIGUEZ SANZ",
+              "lado": "local",
+              "minuto": 29,
               "penalti": false,
-              "propia": false,
-              "lado": "local"
+              "propia": false
             },
             {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "jugador": "ADRIAN LOPEZ LOPEZ",
+              "lado": "visitante",
               "minuto": 32,
-              "jugador": "ADRIAN LOPEZ LOPEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             },
             {
-              "minuto": 44,
-              "jugador": "ADRIAN LOPEZ LOPEZ",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "jugador": "ADRIAN LOPEZ LOPEZ",
+              "lado": "visitante",
+              "minuto": 44,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 71,
+              "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
               "jugador": "ALEJANDRO MOYA GUERRERO",
-              "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
-              "tipo": "roja",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 71,
+              "tipo": "roja"
             },
             {
-              "minuto": 82,
+              "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
               "jugador": "BRAIAN MATIAS EZEQUIEL REINAGA",
-              "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 82,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 90,
+              "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
               "jugador": "VICTOR APARICIO MARIN",
-              "equipo": "CLUB SECCION DEPORTIVA DEL POZO 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "lado": "local",
+              "minuto": 90,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 40,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "RAUL PARRA MUÑOZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 40,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 50,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "CESAR MUÑOZ CASTILLO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 50,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 63,
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
               "jugador": "ADRIAN LOPEZ LOPEZ",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 63,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 88,
-              "jugador": "OMAR GALLA REYES",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "OMAR GALLA REYES",
+              "lado": "visitante",
+              "minuto": 88,
+              "tipo": "amarilla"
             }
           ]
         },
