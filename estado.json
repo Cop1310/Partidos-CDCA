@@ -1236,19 +1236,19 @@
   "https://www.elbalondemadrid.es/competicion/26737768/grupo/26737795/jornadas": {
    "filas": [
     {
-     "dg": 43,
+     "dg": 45,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266052_MR.png",
-     "g": 8,
-     "gc": 9,
-     "gf": 52,
+     "g": 9,
+     "gc": 10,
+     "gf": 55,
      "id": "10655688",
      "nombre": "Madrid Rio-Arganzuela C",
      "nuestro": false,
      "p": 0,
-     "pj": 9,
+     "pj": 10,
      "pos": 1,
-     "pts": 25
+     "pts": 28
     },
     {
      "dg": 23,
@@ -1311,17 +1311,17 @@
      "pts": 19
     },
     {
-     "dg": 8,
+     "dg": 6,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014267240_VILLAVERDE_SAN_ANDRES.png",
      "g": 5,
-     "gc": 12,
-     "gf": 20,
+     "gc": 15,
+     "gf": 21,
      "id": "6826485",
      "nombre": "Villaverde San Andres B",
      "nuestro": false,
-     "p": 2,
-     "pj": 9,
+     "p": 3,
+     "pj": 10,
      "pos": 6,
      "pts": 17
     },
@@ -1467,19 +1467,19 @@
      "pts": 33
     },
     {
-     "dg": 16,
+     "dg": 17,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000038321_GetAttachment.jpg",
-     "g": 9,
-     "gc": 13,
-     "gf": 29,
+     "g": 10,
+     "gc": 14,
+     "gf": 31,
      "id": "526135",
      "nombre": "Esc. Mun. Fut. Villarejo A",
      "nuestro": false,
      "p": 2,
-     "pj": 11,
+     "pj": 12,
      "pos": 2,
-     "pts": 27
+     "pts": 30
     },
     {
      "dg": 16,
@@ -1572,17 +1572,17 @@
      "pts": 17
     },
     {
-     "dg": 13,
+     "dg": 12,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
      "g": 5,
-     "gc": 30,
-     "gf": 43,
+     "gc": 32,
+     "gf": 44,
      "id": "6238195",
      "nombre": "Inter Promesas B",
      "nuestro": false,
-     "p": 6,
-     "pj": 11,
+     "p": 7,
+     "pj": 12,
      "pos": 9,
      "pts": 15
     },
@@ -1698,19 +1698,19 @@
   "https://www.elbalondemadrid.es/competicion/26737943/grupo/27601481/jornadas": {
    "filas": [
     {
-     "dg": 7,
+     "dg": 8,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
-     "g": 7,
+     "g": 8,
      "gc": 0,
-     "gf": 7,
+     "gf": 8,
      "id": "1276",
      "nombre": "San Cristobal de los Angeles A",
      "nuestro": false,
      "p": 0,
-     "pj": 7,
+     "pj": 8,
      "pos": 1,
-     "pts": 21
+     "pts": 24
     },
     {
      "dg": 6,
@@ -1728,6 +1728,21 @@
      "pts": 19
     },
     {
+     "dg": 5,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
+     "g": 6,
+     "gc": 1,
+     "gf": 6,
+     "id": "9471615",
+     "nombre": "San Cristobal de los Angeles C",
+     "nuestro": false,
+     "p": 1,
+     "pj": 7,
+     "pos": 3,
+     "pts": 18
+    },
+    {
      "dg": 3,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
@@ -1739,23 +1754,8 @@
      "nuestro": false,
      "p": 2,
      "pj": 8,
-     "pos": 3,
-     "pts": 16
-    },
-    {
-     "dg": 4,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
-     "g": 5,
-     "gc": 1,
-     "gf": 5,
-     "id": "9471615",
-     "nombre": "San Cristobal de los Angeles C",
-     "nuestro": false,
-     "p": 1,
-     "pj": 6,
      "pos": 4,
-     "pts": 15
+     "pts": 16
     },
     {
      "dg": 4,
@@ -1773,17 +1773,17 @@
      "pts": 13
     },
     {
-     "dg": 3,
+     "dg": 2,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
      "g": 4,
-     "gc": 1,
+     "gc": 2,
      "gf": 4,
      "id": "1847",
      "nombre": "Villaverde Bajo C",
      "nuestro": false,
-     "p": 1,
-     "pj": 6,
+     "p": 2,
+     "pj": 7,
      "pos": 6,
      "pts": 13
     },
@@ -1848,17 +1848,17 @@
      "pts": 1
     },
     {
-     "dg": -7,
+     "dg": -8,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
      "g": 0,
-     "gc": 8,
+     "gc": 9,
      "gf": 1,
      "id": "15951607",
      "nombre": "Orcasitas C",
      "nuestro": false,
-     "p": 6,
-     "pj": 6,
+     "p": 7,
+     "pj": 7,
      "pos": 11,
      "pts": 0
     }
@@ -1868,6 +1868,21 @@
   },
   "https://www.elbalondemadrid.es/competicion/26738071/grupo/26738095/jornadas": {
    "filas": [
+    {
+     "dg": 5,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
+     "g": 6,
+     "gc": 1,
+     "gf": 6,
+     "id": "24235825",
+     "nombre": "Union Deportiva Arganzuela F",
+     "nuestro": false,
+     "p": 1,
+     "pj": 7,
+     "pos": 1,
+     "pts": 18
+    },
     {
      "dg": 4,
      "e": 1,
@@ -1880,23 +1895,8 @@
      "nuestro": false,
      "p": 1,
      "pj": 7,
-     "pos": 1,
-     "pts": 16
-    },
-    {
-     "dg": 4,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
-     "g": 5,
-     "gc": 1,
-     "gf": 5,
-     "id": "24235825",
-     "nombre": "Union Deportiva Arganzuela F",
-     "nuestro": false,
-     "p": 1,
-     "pj": 6,
      "pos": 2,
-     "pts": 15
+     "pts": 16
     },
     {
      "dg": 4,
@@ -1914,49 +1914,64 @@
      "pts": 15
     },
     {
-     "dg": 3,
+     "dg": 2,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
      "g": 5,
-     "gc": 2,
+     "gc": 3,
      "gf": 5,
      "id": "15842097",
      "nombre": "San Cristobal de los Angeles B",
      "nuestro": false,
-     "p": 2,
-     "pj": 7,
+     "p": 3,
+     "pj": 8,
      "pos": 4,
      "pts": 15
     },
     {
-     "dg": 2,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 4,
-     "gc": 2,
-     "gf": 4,
-     "id": "15328637",
-     "nombre": "Ciudad de los Ángeles B",
-     "nuestro": true,
-     "p": 2,
-     "pj": 6,
-     "pos": 5,
-     "pts": 12
-    },
-    {
-     "dg": 2,
+     "dg": 3,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012187655_ESCUDO_modified.png",
-     "g": 3,
+     "g": 4,
      "gc": 2,
-     "gf": 4,
+     "gf": 5,
      "id": "15954882",
      "nombre": "Inter Promesas B",
      "nuestro": false,
      "p": 1,
-     "pj": 6,
+     "pj": 7,
+     "pos": 5,
+     "pts": 14
+    },
+    {
+     "dg": 1,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 4,
+     "gc": 3,
+     "gf": 4,
+     "id": "15328637",
+     "nombre": "Ciudad de los Ángeles B",
+     "nuestro": true,
+     "p": 3,
+     "pj": 7,
      "pos": 6,
-     "pts": 11
+     "pts": 12
+    },
+    {
+     "dg": 0,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
+     "g": 3,
+     "gc": 3,
+     "gf": 3,
+     "id": "24040157",
+     "nombre": "Villaverde Bajo C",
+     "nuestro": false,
+     "p": 3,
+     "pj": 7,
+     "pos": 7,
+     "pts": 10
     },
     {
      "dg": -1,
@@ -1970,71 +1985,56 @@
      "nuestro": false,
      "p": 4,
      "pj": 7,
-     "pos": 7,
+     "pos": 8,
      "pts": 9
     },
     {
-     "dg": -1,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
-     "g": 2,
-     "gc": 3,
-     "gf": 2,
-     "id": "24040157",
-     "nombre": "Villaverde Bajo C",
-     "nuestro": false,
-     "p": 3,
-     "pj": 6,
-     "pos": 8,
-     "pts": 7
-    },
-    {
-     "dg": -5,
+     "dg": -4,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 1,
+     "g": 2,
      "gc": 6,
-     "gf": 1,
+     "gf": 2,
      "id": "21430134",
      "nombre": "Ciudad de los Ángeles C",
      "nuestro": true,
      "p": 6,
-     "pj": 7,
+     "pj": 8,
      "pos": 9,
-     "pts": 3
+     "pts": 6
     },
     {
-     "dg": -6,
+     "dg": -7,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012178178_Escudo_LA_MANCHA_Borde_negroRecurso_1.png",
      "g": 0,
-     "gc": 6,
+     "gc": 7,
      "gf": 0,
      "id": "20086393",
      "nombre": "La Mancha C",
      "nuestro": false,
-     "p": 6,
-     "pj": 6,
+     "p": 7,
+     "pj": 7,
      "pos": 10,
      "pts": 0
     },
     {
-     "dg": -6,
+     "dg": -7,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
      "g": 0,
-     "gc": 6,
+     "gc": 7,
      "gf": 0,
      "id": "15842105",
      "nombre": "San Cristobal de los Angeles C",
      "nuestro": false,
-     "p": 6,
-     "pj": 6,
+     "p": 7,
+     "pj": 7,
      "pos": 11,
      "pts": 0
     }
    ],
-   "jornada": 7,
+   "jornada": 8,
    "titulo": "Segunda Alevín F-7 Grupo 34- SAN CRISTOBAL"
   },
   "https://www.elbalondemadrid.es/competicion/26738132/grupo/26738138/jornadas": {
@@ -2778,62 +2778,62 @@
      "pts": 20
     },
     {
-     "dg": 10,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014267240_VILLAVERDE_SAN_ANDRES.png",
-     "g": 5,
-     "gc": 17,
-     "gf": 27,
-     "id": "6826488",
-     "nombre": "Villaverde San Andres B",
-     "nuestro": false,
-     "p": 1,
-     "pj": 8,
-     "pos": 4,
-     "pts": 17
-    },
-    {
-     "dg": 28,
+     "dg": 30,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014266013_cd_santiago_apostol.jpg",
-     "g": 5,
-     "gc": 13,
-     "gf": 41,
+     "g": 6,
+     "gc": 14,
+     "gf": 44,
      "id": "12232635",
      "nombre": "Santiago Apóstol Villaverde B",
      "nuestro": false,
      "p": 3,
-     "pj": 9,
-     "pos": 5,
-     "pts": 16
+     "pj": 10,
+     "pos": 4,
+     "pts": 19
     },
     {
-     "dg": 15,
+     "dg": 17,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011615023_ESCUDO_ADP.png",
-     "g": 4,
-     "gc": 12,
-     "gf": 27,
+     "g": 5,
+     "gc": 13,
+     "gf": 30,
      "id": "15288427",
      "nombre": "Parla E",
      "nuestro": false,
      "p": 2,
-     "pj": 8,
-     "pos": 6,
-     "pts": 14
+     "pj": 9,
+     "pos": 5,
+     "pts": 17
     },
     {
-     "dg": 15,
+     "dg": 8,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014267240_VILLAVERDE_SAN_ANDRES.png",
+     "g": 5,
+     "gc": 20,
+     "gf": 28,
+     "id": "6826488",
+     "nombre": "Villaverde San Andres B",
+     "nuestro": false,
+     "p": 2,
+     "pj": 9,
+     "pos": 6,
+     "pts": 17
+    },
+    {
+     "dg": 13,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010962150_candil_escudo_color.bmp",
      "g": 3,
-     "gc": 13,
-     "gf": 28,
+     "gc": 16,
+     "gf": 29,
      "id": "8950341",
      "nombre": "Candil Leganes B",
      "nuestro": false,
-     "p": 2,
-     "pj": 8,
+     "p": 3,
+     "pj": 9,
      "pos": 7,
      "pts": 12
     },
@@ -2928,7 +2928,7 @@
      "pts": 0
     }
    ],
-   "jornada": 9,
+   "jornada": 10,
    "titulo": "Segunda Infantil Grupo 34"
   }
  },
@@ -11130,7 +11130,10 @@
     11,
     9
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737768/grupo/26737795/jornadas",
    "visitante": [
     "13538232",
@@ -12911,7 +12914,10 @@
     2,
     5
    ],
-   "resultado": null,
+   "resultado": [
+    1,
+    0
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738071/grupo/26738095/jornadas",
    "visitante": [
     "15328637",
@@ -12935,7 +12941,10 @@
     9,
     10
    ],
-   "resultado": null,
+   "resultado": [
+    1,
+    0
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738071/grupo/26738095/jornadas",
    "visitante": [
     "20086393",
