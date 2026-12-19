@@ -1251,6 +1251,21 @@
      "pts": 25
     },
     {
+     "dg": 23,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
+     "g": 8,
+     "gc": 18,
+     "gf": 41,
+     "id": "15315841",
+     "nombre": "Villaverde Bajo C",
+     "nuestro": false,
+     "p": 2,
+     "pj": 10,
+     "pos": 2,
+     "pts": 24
+    },
+    {
      "dg": 28,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
@@ -1262,23 +1277,8 @@
      "nuestro": false,
      "p": 1,
      "pj": 9,
-     "pos": 2,
-     "pts": 22
-    },
-    {
-     "dg": 18,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
-     "g": 7,
-     "gc": 17,
-     "gf": 35,
-     "id": "15315841",
-     "nombre": "Villaverde Bajo C",
-     "nuestro": false,
-     "p": 2,
-     "pj": 9,
      "pos": 3,
-     "pts": 21
+     "pts": 22
     },
     {
      "dg": 13,
@@ -1296,17 +1296,17 @@
      "pts": 20
     },
     {
-     "dg": 8,
+     "dg": 3,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010857942_1330_ALZOLA.jpg",
      "g": 6,
-     "gc": 17,
-     "gf": 25,
+     "gc": 23,
+     "gf": 26,
      "id": "15283110",
      "nombre": "Alzola-Halcones C",
      "nuestro": false,
-     "p": 2,
-     "pj": 9,
+     "p": 3,
+     "pj": 10,
      "pos": 5,
      "pts": 19
     },
@@ -1356,18 +1356,33 @@
      "pts": 11
     },
     {
-     "dg": -5,
+     "dg": -6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
      "g": 3,
-     "gc": 18,
-     "gf": 13,
+     "gc": 20,
+     "gf": 14,
      "id": "13538232",
      "nombre": "Ciudad de los Ángeles B",
      "nuestro": true,
-     "p": 5,
-     "pj": 9,
+     "p": 6,
+     "pj": 10,
      "pos": 9,
+     "pts": 10
+    },
+    {
+     "dg": -9,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011910375_logo_orcasur_estampado.png",
+     "g": 3,
+     "gc": 30,
+     "gf": 21,
+     "id": "3161",
+     "nombre": "Orcasur Sin Fronteras A",
+     "nuestro": false,
+     "p": 6,
+     "pj": 10,
+     "pos": 10,
      "pts": 10
     },
     {
@@ -1382,23 +1397,8 @@
      "nuestro": false,
      "p": 5,
      "pj": 9,
-     "pos": 10,
-     "pts": 10
-    },
-    {
-     "dg": -10,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011910375_logo_orcasur_estampado.png",
-     "g": 2,
-     "gc": 29,
-     "gf": 19,
-     "id": "3161",
-     "nombre": "Orcasur Sin Fronteras A",
-     "nuestro": false,
-     "p": 6,
-     "pj": 9,
      "pos": 11,
-     "pts": 7
+     "pts": 10
     },
     {
      "dg": -20,
@@ -1446,7 +1446,7 @@
      "pts": 0
     }
    ],
-   "jornada": 9,
+   "jornada": 10,
    "titulo": "Segunda Cadete Grupo 27"
   },
   "https://www.elbalondemadrid.es/competicion/26737819/grupo/26737824/jornadas": {
@@ -1482,6 +1482,21 @@
      "pts": 27
     },
     {
+     "dg": 16,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
+     "g": 7,
+     "gc": 11,
+     "gf": 27,
+     "id": "13613759",
+     "nombre": "Fundacion Leganes C",
+     "nuestro": false,
+     "p": 2,
+     "pj": 12,
+     "pos": 3,
+     "pts": 24
+    },
+    {
      "dg": 33,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258054_adepo.png",
@@ -1493,7 +1508,7 @@
      "nuestro": false,
      "p": 2,
      "pj": 11,
-     "pos": 3,
+     "pos": 4,
      "pts": 23
     },
     {
@@ -1508,7 +1523,7 @@
      "nuestro": false,
      "p": 3,
      "pj": 11,
-     "pos": 4,
+     "pos": 5,
      "pts": 22
     },
     {
@@ -1522,21 +1537,6 @@
      "nombre": "Fundacion Rayo Vallecano C",
      "nuestro": false,
      "p": 4,
-     "pj": 11,
-     "pos": 5,
-     "pts": 21
-    },
-    {
-     "dg": 11,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
-     "g": 6,
-     "gc": 11,
-     "gf": 22,
-     "id": "13613759",
-     "nombre": "Fundacion Leganes C",
-     "nuestro": false,
-     "p": 2,
      "pj": 11,
      "pos": 6,
      "pts": 21
@@ -1662,17 +1662,17 @@
      "pts": 7
     },
     {
-     "dg": -39,
+     "dg": -44,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014277134_LOGO_SMLG___OK__1_.png",
      "g": 1,
-     "gc": 50,
+     "gc": 55,
      "gf": 11,
      "id": "15704127",
      "nombre": "Stella Maris la Gavia A",
      "nuestro": false,
-     "p": 10,
-     "pj": 11,
+     "p": 11,
+     "pj": 12,
      "pos": 15,
      "pts": 3
     },
@@ -1692,7 +1692,7 @@
      "pts": 0
     }
    ],
-   "jornada": 11,
+   "jornada": 12,
    "titulo": "Preferente Infantil Grupo 5"
   },
   "https://www.elbalondemadrid.es/competicion/26737943/grupo/27601481/jornadas": {
@@ -1728,6 +1728,21 @@
      "pts": 19
     },
     {
+     "dg": 3,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
+     "g": 5,
+     "gc": 2,
+     "gf": 5,
+     "id": "334113",
+     "nombre": "San Cristobal de los Angeles B",
+     "nuestro": false,
+     "p": 2,
+     "pj": 8,
+     "pos": 3,
+     "pts": 16
+    },
+    {
      "dg": 4,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
@@ -1739,23 +1754,23 @@
      "nuestro": false,
      "p": 1,
      "pj": 6,
-     "pos": 3,
+     "pos": 4,
      "pts": 15
     },
     {
-     "dg": 3,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
-     "g": 5,
-     "gc": 2,
-     "gf": 5,
-     "id": "334113",
-     "nombre": "San Cristobal de los Angeles B",
+     "dg": 4,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
+     "g": 4,
+     "gc": 3,
+     "gf": 7,
+     "id": "334110",
+     "nombre": "San Fermin C",
      "nuestro": false,
      "p": 2,
      "pj": 7,
-     "pos": 4,
-     "pts": 15
+     "pos": 5,
+     "pts": 13
     },
     {
      "dg": 3,
@@ -1769,67 +1784,67 @@
      "nuestro": false,
      "p": 1,
      "pj": 6,
-     "pos": 5,
+     "pos": 6,
      "pts": 13
     },
     {
-     "dg": 4,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
-     "g": 4,
-     "gc": 3,
-     "gf": 7,
-     "id": "334110",
-     "nombre": "San Fermin C",
-     "nuestro": false,
-     "p": 2,
-     "pj": 6,
-     "pos": 6,
-     "pts": 12
-    },
-    {
-     "dg": -2,
+     "dg": -1,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
-     "g": 2,
+     "g": 3,
      "gc": 6,
-     "gf": 4,
+     "gf": 5,
      "id": "956",
      "nombre": "Orcasitas B",
      "nuestro": false,
      "p": 5,
-     "pj": 7,
+     "pj": 8,
      "pos": 7,
-     "pts": 6
+     "pts": 9
     },
     {
-     "dg": -5,
+     "dg": -7,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
+     "g": 1,
+     "gc": 9,
+     "gf": 2,
+     "id": "23056721",
+     "nombre": "San Fermin D",
+     "nuestro": false,
+     "p": 6,
+     "pj": 7,
+     "pos": 8,
+     "pts": 3
+    },
+    {
+     "dg": -6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000040310_3703_VILLAVERDE%20BAJO.jpg",
      "g": 0,
-     "gc": 6,
+     "gc": 7,
      "gf": 1,
      "id": "21428585",
      "nombre": "Villaverde Bajo D",
      "nuestro": false,
-     "p": 5,
-     "pj": 6,
-     "pos": 8,
+     "p": 6,
+     "pj": 7,
+     "pos": 9,
      "pts": 1
     },
     {
-     "dg": -5,
+     "dg": -6,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000000580_3275-san%20cristobal.jpg",
      "g": 0,
-     "gc": 6,
+     "gc": 7,
      "gf": 1,
      "id": "24025636",
      "nombre": "San Cristobal de los Angeles D",
      "nuestro": false,
-     "p": 5,
-     "pj": 6,
-     "pos": 9,
+     "p": 6,
+     "pj": 7,
+     "pos": 10,
      "pts": 1
     },
     {
@@ -1844,26 +1859,11 @@
      "nuestro": false,
      "p": 6,
      "pj": 6,
-     "pos": 10,
-     "pts": 0
-    },
-    {
-     "dg": -8,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012104587_LOGO_ADC_SAN_FEMRIN_04.png",
-     "g": 0,
-     "gc": 9,
-     "gf": 1,
-     "id": "23056721",
-     "nombre": "San Fermin D",
-     "nuestro": false,
-     "p": 6,
-     "pj": 6,
      "pos": 11,
      "pts": 0
     }
    ],
-   "jornada": 7,
+   "jornada": 8,
    "titulo": "Primera Benjamín F-7 Grupo 36- SAN CRISTOBAL"
   },
   "https://www.elbalondemadrid.es/competicion/26738071/grupo/26738095/jornadas": {
@@ -2055,18 +2055,33 @@
      "pts": 22
     },
     {
-     "dg": 24,
+     "dg": 23,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011114701_00100_0011100932_Fundaci_n_1.png",
      "g": 6,
-     "gc": 20,
-     "gf": 44,
+     "gc": 22,
+     "gf": 45,
      "id": "12294719",
      "nombre": "Fundacion Leganes B",
      "nuestro": false,
-     "p": 1,
-     "pj": 9,
+     "p": 2,
+     "pj": 10,
      "pos": 2,
+     "pts": 20
+    },
+    {
+     "dg": 14,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011589039_MOSCARDO.png",
+     "g": 6,
+     "gc": 27,
+     "gf": 41,
+     "id": "90",
+     "nombre": "Colonia Moscardo A",
+     "nuestro": false,
+     "p": 2,
+     "pj": 10,
+     "pos": 3,
      "pts": 20
     },
     {
@@ -2081,36 +2096,21 @@
      "nuestro": false,
      "p": 2,
      "pj": 9,
-     "pos": 3,
+     "pos": 4,
      "pts": 19
     },
     {
-     "dg": 9,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011589039_MOSCARDO.png",
-     "g": 5,
-     "gc": 27,
-     "gf": 36,
-     "id": "90",
-     "nombre": "Colonia Moscardo A",
-     "nuestro": false,
-     "p": 2,
-     "pj": 9,
-     "pos": 4,
-     "pts": 17
-    },
-    {
-     "dg": 4,
+     "dg": -1,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000054928_Racing_Villaverde.jpg",
      "g": 5,
-     "gc": 18,
+     "gc": 23,
      "gf": 22,
      "id": "10652341",
      "nombre": "Racing de Villaverde A",
      "nuestro": false,
-     "p": 2,
-     "pj": 9,
+     "p": 3,
+     "pj": 10,
      "pos": 5,
      "pts": 17
     },
@@ -2130,19 +2130,19 @@
      "pts": 16
     },
     {
-     "dg": -3,
+     "dg": -2,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 4,
-     "gc": 31,
-     "gf": 28,
+     "g": 5,
+     "gc": 32,
+     "gf": 30,
      "id": "15328645",
      "nombre": "Ciudad de los Ángeles A",
      "nuestro": true,
      "p": 4,
-     "pj": 9,
+     "pj": 10,
      "pos": 7,
-     "pts": 13
+     "pts": 16
     },
     {
      "dg": 8,
@@ -2250,7 +2250,7 @@
      "pts": 3
     }
    ],
-   "jornada": 9,
+   "jornada": 10,
    "titulo": "Preferente Alevín F-7 Grupo 6"
   },
   "https://www.elbalondemadrid.es/competicion/26738300/grupo/26738319/jornadas": {
@@ -5361,7 +5361,10 @@
     7,
     2
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26738132/grupo/26738138/jornadas",
    "visitante": [
     "12294719",
