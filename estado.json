@@ -453,12 +453,12 @@
   "https://www.elbalondemadrid.es/competicion/26737718/grupo/26737723/jornadas": {
    "filas": [
     {
-     "dg": 35,
+     "dg": 38,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
      "g": 13,
      "gc": 16,
-     "gf": 51,
+     "gf": 54,
      "id": "6815292",
      "nombre": "Ciudad de los Ángeles A",
      "nuestro": true,
@@ -468,27 +468,27 @@
      "pts": 40
     },
     {
-     "dg": 35,
+     "dg": 29,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010995681_escudo_conce.jpg",
-     "g": 13,
-     "gc": 12,
-     "gf": 47,
+     "g": 12,
+     "gc": 16,
+     "gf": 45,
      "id": "371",
      "nombre": "Club Escuela de Futbol Concepcion A",
      "nuestro": false,
-     "p": 0,
+     "p": 1,
      "pj": 14,
      "pos": 2,
-     "pts": 40
+     "pts": 37
     },
     {
      "dg": 31,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258142_Escudo_Escuela_Deportiva_Moratalaz_b_300x300.png",
      "g": 11,
-     "gc": 8,
-     "gf": 39,
+     "gc": 9,
+     "gf": 40,
      "id": "625",
      "nombre": "E.D. Moratalaz A",
      "nuestro": false,
@@ -558,21 +558,6 @@
      "pts": 24
     },
     {
-     "dg": 2,
-     "e": 3,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
-     "g": 7,
-     "gc": 25,
-     "gf": 27,
-     "id": "1759",
-     "nombre": "E.D.M. San Blas A",
-     "nuestro": false,
-     "p": 4,
-     "pj": 14,
-     "pos": 8,
-     "pts": 24
-    },
-    {
      "dg": 6,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010921189_3528_TAJAMAR.jpg",
@@ -584,23 +569,23 @@
      "nuestro": false,
      "p": 5,
      "pj": 15,
-     "pos": 9,
+     "pos": 8,
      "pts": 24
     },
     {
-     "dg": -1,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
-     "g": 6,
-     "gc": 26,
-     "gf": 25,
-     "id": "6817156",
-     "nombre": "Union Valdebernardo B",
+     "dg": 2,
+     "e": 3,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010898623_EDM-escudo_57x66_(1).jpg",
+     "g": 7,
+     "gc": 25,
+     "gf": 27,
+     "id": "1759",
+     "nombre": "E.D.M. San Blas A",
      "nuestro": false,
-     "p": 8,
-     "pj": 15,
-     "pos": 10,
-     "pts": 19
+     "p": 4,
+     "pj": 14,
+     "pos": 9,
+     "pts": 24
     },
     {
      "dg": 5,
@@ -614,7 +599,7 @@
      "nuestro": false,
      "p": 7,
      "pj": 14,
-     "pos": 11,
+     "pos": 10,
      "pts": 19
     },
     {
@@ -629,6 +614,21 @@
      "nuestro": false,
      "p": 7,
      "pj": 14,
+     "pos": 11,
+     "pts": 19
+    },
+    {
+     "dg": -1,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010931511_Escudo_ValdeBernardo_Union.png",
+     "g": 6,
+     "gc": 26,
+     "gf": 25,
+     "id": "6817156",
+     "nombre": "Union Valdebernardo B",
+     "nuestro": false,
+     "p": 8,
+     "pj": 15,
      "pos": 12,
      "pts": 19
     },
@@ -678,21 +678,6 @@
      "pts": 15
     },
     {
-     "dg": -22,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014191144_escudo.jfif",
-     "g": 4,
-     "gc": 43,
-     "gf": 21,
-     "id": "10816181",
-     "nombre": "Club de Atletismo los Olmos",
-     "nuestro": false,
-     "p": 10,
-     "pj": 14,
-     "pos": 16,
-     "pts": 12
-    },
-    {
      "dg": -27,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011195225_WhatsApp_Image_2022_07_21_at_07.43.24.jpeg",
@@ -704,8 +689,23 @@
      "nuestro": false,
      "p": 10,
      "pj": 14,
-     "pos": 17,
+     "pos": 16,
      "pts": 10
+    },
+    {
+     "dg": -31,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014191144_escudo.jfif",
+     "g": 3,
+     "gc": 49,
+     "gf": 18,
+     "id": "10816181",
+     "nombre": "Club de Atletismo los Olmos",
+     "nuestro": false,
+     "p": 11,
+     "pj": 14,
+     "pos": 17,
+     "pts": 9
     }
    ],
    "jornada": 34,
@@ -789,6 +789,21 @@
      "pts": 25
     },
     {
+     "dg": 22,
+     "e": 2,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
+     "g": 7,
+     "gc": 25,
+     "gf": 47,
+     "id": "948",
+     "nombre": "Orcasitas A",
+     "nuestro": false,
+     "p": 5,
+     "pj": 14,
+     "pos": 6,
+     "pts": 23
+    },
+    {
      "dg": 23,
      "e": 2,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0000047865_3583%20EMF%20ALUCHE.jpg",
@@ -797,21 +812,6 @@
      "gf": 50,
      "id": "2269821",
      "nombre": "Aluche C",
-     "nuestro": false,
-     "p": 5,
-     "pj": 13,
-     "pos": 6,
-     "pts": 20
-    },
-    {
-     "dg": 21,
-     "e": 2,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0011884056_Logotipo_Escudo_Futbol_A.D._Orcasitas.png",
-     "g": 6,
-     "gc": 23,
-     "gf": 44,
-     "id": "948",
-     "nombre": "Orcasitas A",
      "nuestro": false,
      "p": 5,
      "pj": 13,
@@ -834,17 +834,17 @@
      "pts": 20
     },
     {
-     "dg": 4,
+     "dg": 3,
      "e": 3,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014268810_arganzuela.png",
      "g": 5,
-     "gc": 29,
-     "gf": 33,
+     "gc": 32,
+     "gf": 35,
      "id": "24235804",
      "nombre": "Union Deportiva Arganzuela B",
      "nuestro": false,
-     "p": 5,
-     "pj": 13,
+     "p": 6,
+     "pj": 14,
      "pos": 9,
      "pts": 18
     },
@@ -2130,21 +2130,6 @@
      "pts": 17
     },
     {
-     "dg": -2,
-     "e": 1,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
-     "g": 5,
-     "gc": 32,
-     "gf": 30,
-     "id": "15328645",
-     "nombre": "Ciudad de los Ángeles A",
-     "nuestro": true,
-     "p": 4,
-     "pj": 10,
-     "pos": 7,
-     "pts": 16
-    },
-    {
      "dg": 11,
      "e": 1,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010963772_5146_asoc.retiro_sur.jpg",
@@ -2156,8 +2141,38 @@
      "nuestro": false,
      "p": 3,
      "pj": 9,
+     "pos": 7,
+     "pts": 16
+    },
+    {
+     "dg": -2,
+     "e": 1,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
+     "g": 5,
+     "gc": 32,
+     "gf": 30,
+     "id": "15328645",
+     "nombre": "Ciudad de los Ángeles A",
+     "nuestro": true,
+     "p": 4,
+     "pj": 10,
      "pos": 8,
      "pts": 16
+    },
+    {
+     "dg": 1,
+     "e": 4,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012211011_Escudo_A.D.U._Carrascal__2_.png",
+     "g": 3,
+     "gc": 20,
+     "gf": 21,
+     "id": "13610731",
+     "nombre": "Unión Carrascal B",
+     "nuestro": false,
+     "p": 3,
+     "pj": 10,
+     "pos": 9,
+     "pts": 13
     },
     {
      "dg": -10,
@@ -2171,23 +2186,8 @@
      "nuestro": false,
      "p": 5,
      "pj": 10,
-     "pos": 9,
-     "pts": 13
-    },
-    {
-     "dg": -3,
-     "e": 4,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0012211011_Escudo_A.D.U._Carrascal__2_.png",
-     "g": 2,
-     "gc": 19,
-     "gf": 16,
-     "id": "13610731",
-     "nombre": "Unión Carrascal B",
-     "nuestro": false,
-     "p": 3,
-     "pj": 9,
      "pos": 10,
-     "pts": 10
+     "pts": 13
     },
     {
      "dg": -12,
@@ -2220,6 +2220,21 @@
      "pts": 5
     },
     {
+     "dg": -11,
+     "e": 0,
+     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258198_C.D._GOYA.png",
+     "g": 1,
+     "gc": 38,
+     "gf": 27,
+     "id": "15292320",
+     "nombre": "Goya B",
+     "nuestro": false,
+     "p": 9,
+     "pj": 10,
+     "pos": 13,
+     "pts": 3
+    },
+    {
      "dg": -36,
      "e": 0,
      "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0010857942_1330_ALZOLA.jpg",
@@ -2228,21 +2243,6 @@
      "gf": 18,
      "id": "846698",
      "nombre": "Alzola-Halcones A",
-     "nuestro": false,
-     "p": 8,
-     "pj": 9,
-     "pos": 13,
-     "pts": 3
-    },
-    {
-     "dg": -7,
-     "e": 0,
-     "escudo": "https://www.elbalondemadrid.es/escudo/Clubes/00100_0014258198_C.D._GOYA.png",
-     "g": 1,
-     "gc": 33,
-     "gf": 26,
-     "id": "15292320",
-     "nombre": "Goya B",
      "nuestro": false,
      "p": 8,
      "pj": 9,
@@ -3641,6 +3641,56 @@
    "escudo_local": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014258269_ESC_C.D._CIUDAD_DE_LOS__NGELES.png",
    "escudo_visitante": "https://appweb.rffm.es/pnfg/pimg/Clubes/00100_0014191144_escudo.jfif",
    "fecha": "2026-12-19",
+   "goles": [
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "YAGO CORDOBA DE DIEGO",
+     "lado": "local",
+     "minuto": 1,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "RAUL MARIO NICOLAU",
+     "lado": "local",
+     "minuto": 16,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARCOS MUÑOZ GARCIA",
+     "lado": "local",
+     "minuto": 18,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "LEONEL RAMIREZ MARTINEZ",
+     "lado": "local",
+     "minuto": 65,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARC CAYETANO ENGONGA",
+     "lado": "local",
+     "minuto": 70,
+     "penalti": false,
+     "propia": false
+    },
+    {
+     "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+     "jugador": "MARC CAYETANO ENGONGA",
+     "lado": "local",
+     "minuto": 90,
+     "penalti": false,
+     "propia": false
+    }
+   ],
    "grupo": "Preferente Juvenil Grupo 5",
    "hora": "19:00",
    "jornada": 14,
@@ -3652,7 +3702,11 @@
     1,
     16
    ],
-   "resultado": null,
+   "resultado": [
+    6,
+    0
+   ],
+   "tarjetas": [],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737718/grupo/26737723/jornadas",
    "visitante": [
     "10816181",
@@ -7315,7 +7369,10 @@
     5,
     12
    ],
-   "resultado": null,
+   "resultado": [
+    2,
+    1
+   ],
    "url_grupo": "https://www.elbalondemadrid.es/competicion/26737724/grupo/26737735/jornadas",
    "visitante": [
     "15283750",
