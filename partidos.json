@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24 14:03",
+  "generado": "2026-12-25 13:56",
   "desde": "2026-12-26",
   "hasta": "2026-12-27",
   "texto": "",
@@ -4265,42 +4265,42 @@
           ],
           "goles": [
             {
-              "minuto": 88,
-              "jugador": "ISMAILA THIAM TALL",
               "equipo": "E.D. MORATALAZ 'B'",
+              "jugador": "ISMAILA THIAM TALL",
+              "lado": "visitante",
+              "minuto": 88,
               "penalti": false,
-              "propia": false,
-              "lado": "visitante"
+              "propia": false
             }
           ],
           "tarjetas": [
             {
-              "minuto": 88,
-              "jugador": "ROBERTO MUÑOZ CASTILLO",
               "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "amarilla",
-              "lado": "local"
+              "jugador": "ROBERTO MUÑOZ CASTILLO",
+              "lado": "local",
+              "minuto": 88,
+              "tipo": "amarilla"
             },
             {
+              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
+              "jugador": "ROBERTO MUÑOZ CASTILLO",
+              "lado": "local",
               "minuto": 89,
-              "jugador": "ROBERTO MUÑOZ CASTILLO",
-              "equipo": "C.D. CIUDAD LOS ANGELES 'A'",
-              "tipo": "roja",
-              "lado": "local"
+              "tipo": "roja"
             },
             {
-              "minuto": 70,
+              "equipo": "E.D. MORATALAZ 'B'",
               "jugador": "PEDRO LUQUE PEÑALOSA",
-              "equipo": "E.D. MORATALAZ 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "lado": "visitante",
+              "minuto": 70,
+              "tipo": "amarilla"
             },
             {
-              "minuto": 88,
-              "jugador": "IKER DOMINGUEZ TRILLO",
               "equipo": "E.D. MORATALAZ 'B'",
-              "tipo": "amarilla",
-              "lado": "visitante"
+              "jugador": "IKER DOMINGUEZ TRILLO",
+              "lado": "visitante",
+              "minuto": 88,
+              "tipo": "amarilla"
             }
           ]
         },
